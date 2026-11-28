@@ -1040,5 +1040,22 @@
       "transport": "fallback",
       "summary": "Изучено (Проект: Alberta): «GitHub - ruvn-1fgas/2gis-parser: Scrapy parser for 2gis · GitHub». Ключевое: Scrapy parser for 2gis. Contribute to ruvn-1fgas/2gis-parser development by creating an account on GitHub."
     }
+  },
+  {
+    "at": "2026-11-28T21:11:04+00:00",
+    "source": "github_actions_cloud_24_7",
+    "version": "34.3",
+    "model_engine": "structured-cloud-analyzer (добавьте GEMINI_API_KEY в GitHub Secrets)",
+    "active_tier": "hydrogen",
+    "cycle": 175,
+    "tasks": [],
+    "study": {
+      "title": "⚠️ У @aliashirani ещё не настроен Chat ID или Bot Token. — контекст: https://www.facebook.com/share/v/19sbi5mvuC/ (https://www.facebook.com/",
+      "url": "https://www.facebook.com/share/v/19sbi5mvuC/",
+      "model": "structured-cloud-analyzer",
+      "tier": "hydrogen",
+      "transport": "fallback",
+      "summary": "Изучено (Проект: Главный Штаб): «Facebook». Ключевое: 🚨 WHO TOLD YOU THAT YOU HAVE TO USE YOUR PERSONAL CREDIT TO GET A CAR? 👀🚘 Most people walk into a dealership thinking their Social Security number and..."
+    }
   }
 ]
