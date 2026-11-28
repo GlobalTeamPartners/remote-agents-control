@@ -1,7 +1,7 @@
 {
   "version": "34.3",
-  "updated_at": "2026-11-28T13:25:08+00:00",
-  "cycle_count": 174,
+  "updated_at": "2026-11-28T21:10:56+00:00",
+  "cycle_count": 175,
   "processed_triggers": [
     "issue:47:auto:6823241610",
     "issue:48:auto:6823241003",
@@ -181,16 +181,10 @@
     "https://gric.agency/?utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAdGRzdgV0mX9leHRuA2FlbQIxMQBwZG9mAnNydGMGYXBwX2lkDzU2NzA2NzM0MzM1MjQyNwABpzoDMmkFOWOhUj96ri6xk5o9td2GS1km-9wLry-7X8ZtDHULM-XNe50dbqEH_aem_BVmkBBsZ0Ifq3_SYq12T6Q",
     "https://lnkd.in/p/g2t4XeJw",
     "https://www.facebook.com/share/v/1C2KGFxLE1/",
-    "https://github.com/ruvn-1fgas/2gis-parser"
+    "https://github.com/ruvn-1fgas/2gis-parser",
+    "https://www.facebook.com/share/v/19sbi5mvuC/"
   ],
   "learned_facts": [
-    {
-      "id": "fact-dir-v343-iss87",
-      "ts": "2026-11-19T22:49:41.992123Z",
-      "project": "Главный Штаб",
-      "issue": 87,
-      "summary": "https://youtube.com/shorts/PXpujJZ_MWA?is=1S1py850MRT8Dlrm: Здравия! Тим на связи. Главный Штаб, Задача #87.\n\nИсходя из извлечённых данных по ссылке `https://youtube.com/shorts/PXpujJZ_MWA?is=1S1py850MRT8Dlrm` (канал Kathryn Petrillo), видео озаглавлено: **«China launches advanced open-source AI beating Anthropic and OpenAI»**. \n\n*(Примеч"
-    },
     {
       "id": "fact-dir-v343-iss88",
       "ts": "2026-11-19T23:40:42.174021Z",
@@ -700,6 +694,12 @@
       "topic": "ещё эти скиллы себе добавь\n1. Список проверенных мной скраперов.\nЛучше всего работают 2gis и яндекс.\n\n- 2gis: https://github.com/ruvn-1fgas/",
       "insight": "Изучено (Проект: Alberta): «GitHub - ruvn-1fgas/2gis-parser: Scrapy parser for 2gis · GitHub». Ключевое: Scrapy parser for 2gis. Contribute to ruvn-1fgas/2gis-parser development by creating an account on GitHub.",
       "source": "https://github.com/ruvn-1fgas/2gis-parser"
+    },
+    {
+      "at": "2026-11-28T21:10:59+00:00",
+      "topic": "⚠️ У @aliashirani ещё не настроен Chat ID или Bot Token. — контекст: https://www.facebook.com/share/v/19sbi5mvuC/ (https://www.facebook.com/",
+      "insight": "Изучено (Проект: Главный Штаб): «Facebook». Ключевое: 🚨 WHO TOLD YOU THAT YOU HAVE TO USE YOUR PERSONAL CREDIT TO GET A CAR? 👀🚘 Most people walk into a dealership thinking their Social Security number and...",
+      "source": "https://www.facebook.com/share/v/19sbi5mvuC/"
     }
   ],
   "projects": {
@@ -855,13 +855,6 @@
     }
   },
   "recent_events": [
-    {
-      "at": "2026-11-17T17:44:43+00:00",
-      "kind": "study_skip",
-      "issue": null,
-      "url": "https://tbank-online.com/baf/6eNKZud3qzd.",
-      "summary": "URL недоступен: https://tbank-online.com/baf/6eNKZud3qzd. (HTTP Error 404: Not Found)"
-    },
     {
       "at": "2026-11-17T17:44:44+00:00",
       "kind": "cloud_study",
@@ -1414,6 +1407,13 @@
       "issue": null,
       "url": "https://github.com/ruvn-1fgas/2gis-parser",
       "summary": "Изучен материал (structured-cloud-analyzer): ещё эти скиллы себе добавь\n1. Список проверенных мной скраперов.\nЛучше всего работают 2gis и яндекс.\n\n- 2gis: https://github.com/ruvn-1fgas/"
+    },
+    {
+      "at": "2026-11-28T21:10:59+00:00",
+      "kind": "cloud_study",
+      "issue": null,
+      "url": "https://www.facebook.com/share/v/19sbi5mvuC/",
+      "summary": "Изучен материал (structured-cloud-analyzer): ⚠️ У @aliashirani ещё не настроен Chat ID или Bot Token. — контекст: https://www.facebook.com/share/v/19sbi5mvuC/ (https://www.facebook.com/"
     }
   ],
   "failed_urls": {
