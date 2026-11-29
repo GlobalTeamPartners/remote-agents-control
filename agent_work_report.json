@@ -1074,5 +1074,22 @@
       "transport": "fallback",
       "summary": "Изучено (Проект: Позновалка): «- YouTube». Ключевое: YouTube видео/Short: «The EASIEST AI Side Hustle To Start Today (Copy This)» · Канал: The Diary Of A CEO Clips (https://www.youtube.com/@TheDiaryOfACEOClips) | Enjoy the videos and music you love, upload original content, and share it all with friends, family, and th"
     }
+  },
+  {
+    "at": "2026-11-29T10:20:39+00:00",
+    "source": "github_actions_cloud_24_7",
+    "version": "34.3",
+    "model_engine": "structured-cloud-analyzer (добавьте GEMINI_API_KEY в GitHub Secrets)",
+    "active_tier": "hydrogen",
+    "cycle": 177,
+    "tasks": [],
+    "study": {
+      "title": "https://exponentialtraffic.com/dfy?gc_id=24276174909&h_ga_id=199975383066&h_ad_id=825831980795&",
+      "url": "https://exponentialtraffic.com/dfy?gc_id=24276174909&h_ga_id=199975383066&h_ad_id=825831980795&h_keyword_id=&h_keyword=&h_placement=youtube.com&gad_source=2&gad_campaignid=24276174909",
+      "model": "structured-cloud-analyzer",
+      "tier": "hydrogen",
+      "transport": "fallback",
+      "summary": "Изучено (Проект: Traffic): «[Бесплатный Тренинг] Для Коучей, Экспертов и Наставников». Ключевое: Как Новая Воронка «ShortПрогрева™» Приносит 10-15 Платёжеспособных Клиентов с Чеком от $1,000 за 10 дней БЕЗ Риска, Опыта ИЛИ Усилий. Всё уже протестировано и готово, просто внедрите и получайте клиентов. Если вы не получае"
+    }
   }
 ]
