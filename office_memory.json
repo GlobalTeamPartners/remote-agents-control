@@ -1,7 +1,7 @@
 {
   "version": "34.3",
-  "updated_at": "2026-11-29T17:29:43.192819Z",
-  "cycle_count": 183,
+  "updated_at": "2026-11-29T18:49:09+00:00",
+  "cycle_count": 184,
   "processed_triggers": [
     "issue:47:auto:6823241610",
     "issue:48:auto:6823241003",
@@ -184,54 +184,10 @@
     "https://github.com/ruvn-1fgas/2gis-parser",
     "https://www.facebook.com/share/v/19sbi5mvuC/",
     "https://youtu.be/NhqSuQPPvbg?is=BolUfgmpvbs9dU-h",
-    "https://exponentialtraffic.com/dfy?gc_id=24276174909&h_ga_id=199975383066&h_ad_id=825831980795&h_keyword_id=&h_keyword=&h_placement=youtube.com&gad_source=2&gad_campaignid=24276174909"
+    "https://exponentialtraffic.com/dfy?gc_id=24276174909&h_ga_id=199975383066&h_ad_id=825831980795&h_keyword_id=&h_keyword=&h_placement=youtube.com&gad_source=2&gad_campaignid=24276174909",
+    "https://dmitri-kovpak.online/?tgclid=ozlH9VHANg5E7Fg_OAtX-4jrZTr7uEOA-045Ey2hQGk"
   ],
   "learned_facts": [
-    {
-      "at": "2026-11-20T02:18:32+00:00",
-      "topic": "Детально посмотри что делает этот сайт и что сделанно, какие разработки использует и в чём преимущества",
-      "insight": "Изучено (Проект: Главный Штаб): «IT Outsourcing & BPO Portal | Outsource to Uzbekistan». Ключевое: Official national portal for IT & BPO outsourcing in Uzbekistan. Connect with IT Park residents, access 0% corporate tax, and scale tech operations.",
-      "source": "https://www.outsource.gov.uz/en?fbclid=IwVERDUAVp6epleHRuA2FlbQIxMABwZG9mBXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABHwLWH0ulQFCPNCt2zHCOLCWgPTn7JRn43tiOq7bgbCEZbiVFupzLXXGMmUGK_aem_4preRR"
-    },
-    {
-      "at": "2026-11-20T10:17:30+00:00",
-      "topic": "https://quasarlab.dev/",
-      "insight": "Изучено (Проект: Главный Штаб): «Quasar Lab — Creative Development Studio | Web, Apps & AI». Ключевое: Quasar Lab is a creative development studio: custom websites, cross-platform apps, automation & AI systems, and sonic branding — engineered from concept to production.",
-      "source": "https://quasarlab.dev/"
-    },
-    {
-      "id": "fact-dir-v343-iss90",
-      "ts": "2026-11-20T12:37:36.963720Z",
-      "project": "Traffic",
-      "issue": 90,
-      "summary": "https://www.instagram.com/p/Df2vZaXE7RH/?img_index=4&cnvx=MTR6NGk1MXc0NTllZw==: ### Analysis of the Provided Instagram Link\n\nBased on the extracted link data, the URL points to an Instagram post by **Марк Светозаров | Нейросети | ИИ контент-завод** (`ythemark`), published in mid-November. Due to Instagram’s strict scraping protections, the deep post body tex"
-    },
-    {
-      "at": "2026-11-20T18:42:29+00:00",
-      "topic": "Задача #83: CMD: TIM: [Тим] https://quasarlab.dev/ | PROJ: Главный Штаб",
-      "insight": "⚛️ **Antigravity 2.31 Cloud (Облачный Совет Агентов 24/7 (Hydrogen)) — структурированный разбор 24/7**\n\n**Задача:** CMD: TIM: [Тим] https://quasarlab.dev/ | PROJ: Главный Штаб\n\n**Изученные источники и извлечённые факты:**\n- 🔗 **Quasar Lab — Creative Development Studio | Web, Apps & AI** (`https://quasarlab.dev/`)\n  > Quasar Lab is a creative development studio: custom websites, cross-platform apps, automation & AI systems, and sonic branding — en",
-      "source": "issue #83"
-    },
-    {
-      "at": "2026-11-21T00:17:53+00:00",
-      "topic": "Задача #86: CMD: CMD: TIM: [Тим] https://clodix.ai — Разбор + собственный бесплатный SEO-автопилот и SaaS на продажу | PROJ: 12 IT Продуктов",
-      "insight": "⚛️ **Antigravity 2.31 Cloud (Облачный Совет Агентов 24/7 (Hydrogen)) — структурированный разбор 24/7**\n\n**Задача:** CMD: CMD: TIM: [Тим] https://clodix.ai — Разбор + собственный бесплатный SEO-автопилот и SaaS на продажу | PROJ: 12 IT Продуктов (Короче Капитан)\n\n**Изученные источники и извлечённые факты:**\n- 🔗 **Clodix — SEO grind, handled for you** (`https://clodix.ai`)\n  > Clodix writes, optimizes, and posts SEO content proven to rank on Google",
-      "source": "issue #86"
-    },
-    {
-      "at": "2026-11-20T18:42:31+00:00",
-      "topic": "Clodix.ai — Разбор ($18-$39/мес) + Свой бесплатный SEO/GEO-автопилот и SaaS на продажу",
-      "insight": "Изучено (Проект: 12 IT Продуктов (Короче Капитан)): «Clodix — SEO grind, handled for you». Ключевое: Clodix writes, optimizes, and posts SEO content proven to rank on Google. Connect your site once and grow your search traffic on autopilot — no SEO skills needed.",
-      "source": "https://www.clodix.ai/"
-    },
-    {
-      "id": "v34.7_autonomous_sprint_2026_11_20",
-      "ts": "2026-11-20T19:55:34Z",
-      "project": "Главный Штаб",
-      "source": "antigravity_director_tim_sprint",
-      "topic": "v34.7 Autonomous Sprint: SEO 98/100, Mutex Fix, /trends, /article Clodix, 15 B2B Drafts",
-      "summary": "Fixed office_seo_worker.py Windows mutex leak (release_seo_mutex in try/finally + regression test). Local Office HTML SEO boosted 95.3 -> 98.0/100 (index.html 100/100 live, index_en 99/100 live, agents_live 87 -> 99/100). Wired /trends + daily 09:30 Money Trend Radar & /article <url> Clodix $0/mo generator directly into @unitybusinessbot and Director Tim NLU. Added /api/harness-status and /api/money-trends on 127.0.0.1:18799. Generated 100/100 Clodix SEO packs for unityspiritpartners.com, alberta-hub, and remote-agents-control. Prepared 15 personalized B2B detailing outreach emails strictly in Gmail Drafts (unityspiritteam@gmail.com, 0 sent). Diagnosed globalplus.tech expired Let's Encrypt SSL cert (*.globalplus.tech, IP 37.140.192.174, expired 2026-08-30)."
-    },
     {
       "id": "fact-dir-v343-iss91",
       "ts": "2026-11-20T20:02:31.784522Z",
@@ -742,6 +698,12 @@
       "project": "Личный Офис: @swat9248",
       "issue": 143,
       "summary": "Изучи мой бизнес план, все плюсы и минусы и дай развернутый ответ по поводу моего проекта, какая вероятность на успех, где ожидать подводные камни и тд: Приветствую, `@swat9248`! На связи **Тим**, твой Личный ИИ-Директор в Global Spirit Group (Контур: *Личный Офис: @swat9248*, Задача #143).\n\nТы упомянул, что хочешь передать бизнес-план для глубокого аудита, поиска плюсов, минусов, подводных камней и оценки вероятности успеха. На "
+    },
+    {
+      "at": "2026-11-29T18:49:14+00:00",
+      "topic": "Что он предлагает как мы можем это о чём он говорит применить для нас — контекст: Практикум для селлеров в Москве\nhttps://dmitri-kovpak.onli",
+      "insight": "Изучено (Проект: Traffic): «Практикум для селлеров в Москве». Ключевое: Крупнейший практикум в России для селлеров от селлеров",
+      "source": "https://dmitri-kovpak.online/?tgclid=ozlH9VHANg5E7Fg_OAtX-4jrZTr7uEOA-045Ey2hQGk"
     }
   ],
   "projects": {
@@ -897,13 +859,6 @@
     }
   },
   "recent_events": [
-    {
-      "at": "2026-11-17T21:41:10+00:00",
-      "kind": "cloud_task_executed",
-      "issue": 76,
-      "url": null,
-      "summary": "#76 (Облачный Совет Агентов 24/7 (Hydrogen) / structured-cloud-analyzer): CMD: TIM: https://www.instagram.com/p/DfR88NsgI2O/?img_index=9&vrfl=MW5hb241ZGNiandjaw== | PROJ: Входящие_Офис"
-    },
     {
       "at": "2026-11-17T21:42:57+00:00",
       "kind": "cloud_task_executed",
@@ -1456,6 +1411,13 @@
       "issue": null,
       "url": "https://exponentialtraffic.com/dfy?gc_id=24276174909&h_ga_id=199975383066&h_ad_id=825831980795&h_keyword_id=&h_keyword=&h_placement=youtube.com&gad_source=2&gad_campaignid=24276174909",
       "summary": "Изучен материал (structured-cloud-analyzer): https://exponentialtraffic.com/dfy?gc_id=24276174909&h_ga_id=199975383066&h_ad_id=825831980795&"
+    },
+    {
+      "at": "2026-11-29T18:49:14+00:00",
+      "kind": "cloud_study",
+      "issue": null,
+      "url": "https://dmitri-kovpak.online/?tgclid=ozlH9VHANg5E7Fg_OAtX-4jrZTr7uEOA-045Ey2hQGk",
+      "summary": "Изучен материал (structured-cloud-analyzer): Что он предлагает как мы можем это о чём он говорит применить для нас — контекст: Практикум для селлеров в Москве\nhttps://dmitri-kovpak.onli"
     }
   ],
   "failed_urls": {
