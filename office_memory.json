@@ -1,7 +1,7 @@
 {
   "version": "34.3",
-  "updated_at": "2026-11-29T02:03:52+00:00",
-  "cycle_count": 176,
+  "updated_at": "2026-11-29T10:20:34+00:00",
+  "cycle_count": 177,
   "processed_triggers": [
     "issue:47:auto:6823241610",
     "issue:48:auto:6823241003",
@@ -183,16 +183,10 @@
     "https://www.facebook.com/share/v/1C2KGFxLE1/",
     "https://github.com/ruvn-1fgas/2gis-parser",
     "https://www.facebook.com/share/v/19sbi5mvuC/",
-    "https://youtu.be/NhqSuQPPvbg?is=BolUfgmpvbs9dU-h"
+    "https://youtu.be/NhqSuQPPvbg?is=BolUfgmpvbs9dU-h",
+    "https://exponentialtraffic.com/dfy?gc_id=24276174909&h_ga_id=199975383066&h_ad_id=825831980795&h_keyword_id=&h_keyword=&h_placement=youtube.com&gad_source=2&gad_campaignid=24276174909"
   ],
   "learned_facts": [
-    {
-      "id": "fact-dir-v343-iss89",
-      "ts": "2026-11-19T23:40:49.253941Z",
-      "project": "Traffic",
-      "issue": 89,
-      "summary": "Изучи что за сеть и как была сделана, что рекламирует?: Привет! На связи **Тим**, Личный ИИ-Директор Global Spirit Group (контур «Traffic»). \n\nПоскольку прямая ссылка на видео YouTube (`https://youtube.com/shorts/C8PkQngLV8U`) не была передана через парсер контекста в этот блок выполнения, а внешние ссылки в запросе отсутствуют, я дам"
-    },
     {
       "at": "2026-11-20T02:18:32+00:00",
       "topic": "Детально посмотри что делает этот сайт и что сделанно, какие разработки использует и в чём преимущества",
@@ -700,6 +694,12 @@
       "topic": "https://youtu.be/NhqSuQPPvbg?is=BolUfgmpvbs9dU-h изучи и примени инструменты и создай план для",
       "insight": "Изучено (Проект: Позновалка): «- YouTube». Ключевое: YouTube видео/Short: «The EASIEST AI Side Hustle To Start Today (Copy This)» · Канал: The Diary Of A CEO Clips (https://www.youtube.com/@TheDiaryOfACEOClips) | Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
       "source": "https://youtu.be/NhqSuQPPvbg?is=BolUfgmpvbs9dU-h"
+    },
+    {
+      "at": "2026-11-29T10:20:36+00:00",
+      "topic": "https://exponentialtraffic.com/dfy?gc_id=24276174909&h_ga_id=199975383066&h_ad_id=825831980795&",
+      "insight": "Изучено (Проект: Traffic): «[Бесплатный Тренинг] Для Коучей, Экспертов и Наставников». Ключевое: Как Новая Воронка «ShortПрогрева™» Приносит 10-15 Платёжеспособных Клиентов с Чеком от $1,000 за 10 дней БЕЗ Риска, Опыта ИЛИ Усилий. Всё уже протестировано и готово, просто внедрите и получайте клиентов. Если вы не получаете клиентов, тогда мы работаем БЕСПЛАТНО.",
+      "source": "https://exponentialtraffic.com/dfy?gc_id=24276174909&h_ga_id=199975383066&h_ad_id=825831980795&h_keyword_id=&h_keyword=&h_placement=youtube.com&gad_source=2&gad_campaignid=24276174"
     }
   ],
   "projects": {
@@ -855,13 +855,6 @@
     }
   },
   "recent_events": [
-    {
-      "at": "2026-11-17T21:39:08+00:00",
-      "kind": "cloud_task_executed",
-      "issue": 77,
-      "url": null,
-      "summary": "#77 (Облачный Совет Агентов 24/7 (Hydrogen) / structured-cloud-analyzer): CMD: TIM: [Тим] https://www.instagram.com/reel/DfQWuxWTUul/?mdxt=eW13cG53YnZmMjN5 | PROJ: Главный Штаб"
-    },
     {
       "at": "2026-11-17T21:41:10+00:00",
       "kind": "cloud_task_executed",
@@ -1414,6 +1407,13 @@
       "issue": null,
       "url": "https://youtu.be/NhqSuQPPvbg?is=BolUfgmpvbs9dU-h",
       "summary": "Изучен материал (structured-cloud-analyzer): https://youtu.be/NhqSuQPPvbg?is=BolUfgmpvbs9dU-h изучи и примени инструменты и создай план для "
+    },
+    {
+      "at": "2026-11-29T10:20:36+00:00",
+      "kind": "cloud_study",
+      "issue": null,
+      "url": "https://exponentialtraffic.com/dfy?gc_id=24276174909&h_ga_id=199975383066&h_ad_id=825831980795&h_keyword_id=&h_keyword=&h_placement=youtube.com&gad_source=2&gad_campaignid=24276174909",
+      "summary": "Изучен материал (structured-cloud-analyzer): https://exponentialtraffic.com/dfy?gc_id=24276174909&h_ga_id=199975383066&h_ad_id=825831980795&"
     }
   ],
   "failed_urls": {
