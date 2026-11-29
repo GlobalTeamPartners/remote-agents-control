@@ -1,7 +1,7 @@
 {
   "version": "34.3",
-  "updated_at": "2026-11-28T21:10:56+00:00",
-  "cycle_count": 175,
+  "updated_at": "2026-11-29T02:03:52+00:00",
+  "cycle_count": 176,
   "processed_triggers": [
     "issue:47:auto:6823241610",
     "issue:48:auto:6823241003",
@@ -182,16 +182,10 @@
     "https://lnkd.in/p/g2t4XeJw",
     "https://www.facebook.com/share/v/1C2KGFxLE1/",
     "https://github.com/ruvn-1fgas/2gis-parser",
-    "https://www.facebook.com/share/v/19sbi5mvuC/"
+    "https://www.facebook.com/share/v/19sbi5mvuC/",
+    "https://youtu.be/NhqSuQPPvbg?is=BolUfgmpvbs9dU-h"
   ],
   "learned_facts": [
-    {
-      "id": "fact-dir-v343-iss88",
-      "ts": "2026-11-19T23:40:42.174021Z",
-      "project": "True 1 Team",
-      "issue": 88,
-      "summary": "https://youtube.com/shorts/C8PkQngLV8U?is=RYCn7N3WUiSgnOac: ### Tim AI Director Report | True 1 Team (Issue #88)\n\nBased on the provided link data (`https://youtube.com/shorts/C8PkQngLV8U?is=RYCn7N3WUiSgnOac`), the scraped metadata is:\n* **Title:** Сны после маринованной утки\n* **Channel:** История одного вокалиста (`@digriz`)\n* **Content "
-    },
     {
       "id": "fact-dir-v343-iss89",
       "ts": "2026-11-19T23:40:49.253941Z",
@@ -700,6 +694,12 @@
       "topic": "⚠️ У @aliashirani ещё не настроен Chat ID или Bot Token. — контекст: https://www.facebook.com/share/v/19sbi5mvuC/ (https://www.facebook.com/",
       "insight": "Изучено (Проект: Главный Штаб): «Facebook». Ключевое: 🚨 WHO TOLD YOU THAT YOU HAVE TO USE YOUR PERSONAL CREDIT TO GET A CAR? 👀🚘 Most people walk into a dealership thinking their Social Security number and...",
       "source": "https://www.facebook.com/share/v/19sbi5mvuC/"
+    },
+    {
+      "at": "2026-11-29T02:03:55+00:00",
+      "topic": "https://youtu.be/NhqSuQPPvbg?is=BolUfgmpvbs9dU-h изучи и примени инструменты и создай план для",
+      "insight": "Изучено (Проект: Позновалка): «- YouTube». Ключевое: YouTube видео/Short: «The EASIEST AI Side Hustle To Start Today (Copy This)» · Канал: The Diary Of A CEO Clips (https://www.youtube.com/@TheDiaryOfACEOClips) | Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+      "source": "https://youtu.be/NhqSuQPPvbg?is=BolUfgmpvbs9dU-h"
     }
   ],
   "projects": {
@@ -855,13 +855,6 @@
     }
   },
   "recent_events": [
-    {
-      "at": "2026-11-17T17:44:44+00:00",
-      "kind": "cloud_study",
-      "issue": null,
-      "url": "https://lp-demo.altahq.com/?utm_term=&utm_campaign=PPG+DemandGen_UK+USA_Tests&utm_source=adwords&utm_medium=ppc&utm_id=24010572905&hsa_acc=1922078764&hsa_cam=24010572905&hsa_grp=201787091475&hsa_ad=827969908054&hsa_src=ytis&hsa_tgt=&hsa_kw=&hsa_mt=&hsa_net=adwords&hsa_ver=3&gad_source=2&gad_campaignid=24010572905",
-      "summary": "Изучен материал (structured-cloud-analyzer): https://lp-demo.altahq.com/?utm_term=&utm_campaign=PPG+DemandGen_UK+USA_Tests&utm_source=adword"
-    },
     {
       "at": "2026-11-17T21:39:08+00:00",
       "kind": "cloud_task_executed",
@@ -1414,6 +1407,13 @@
       "issue": null,
       "url": "https://www.facebook.com/share/v/19sbi5mvuC/",
       "summary": "Изучен материал (structured-cloud-analyzer): ⚠️ У @aliashirani ещё не настроен Chat ID или Bot Token. — контекст: https://www.facebook.com/share/v/19sbi5mvuC/ (https://www.facebook.com/"
+    },
+    {
+      "at": "2026-11-29T02:03:55+00:00",
+      "kind": "cloud_study",
+      "issue": null,
+      "url": "https://youtu.be/NhqSuQPPvbg?is=BolUfgmpvbs9dU-h",
+      "summary": "Изучен материал (structured-cloud-analyzer): https://youtu.be/NhqSuQPPvbg?is=BolUfgmpvbs9dU-h изучи и примени инструменты и создай план для "
     }
   ],
   "failed_urls": {
