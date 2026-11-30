@@ -1,7 +1,7 @@
 {
   "version": "34.3",
-  "updated_at": "2026-11-30T17:14:44+00:00",
-  "cycle_count": 190,
+  "updated_at": "2026-11-30T23:05:42+00:00",
+  "cycle_count": 191,
   "processed_triggers": [
     "issue:47:auto:6823241610",
     "issue:48:auto:6823241003",
@@ -190,16 +190,10 @@
     "https://dmitri-kovpak.online/?tgclid=ozlH9VHANg5E7Fg_OAtX-4jrZTr7uEOA-045Ey2hQGk",
     "http://FTD.team",
     "https://youtube.com/shorts/hRdxDtdz6RA?is=GJ9t98y5nuWZTIx4",
-    "https://youtube.com/shorts/6EMZ5GWt0q0?is=W_F2LA0BsHkHfbj_"
+    "https://youtube.com/shorts/6EMZ5GWt0q0?is=W_F2LA0BsHkHfbj_",
+    "https://youtu.be/Hgd1rxrIYGM"
   ],
   "learned_facts": [
-    {
-      "id": "fact-dir-v343-iss93",
-      "ts": "2026-11-21T02:02:37.548651Z",
-      "project": "Traffic",
-      "issue": 93,
-      "summary": "Study and let's connect this method: ### Analysis & Integration Plan: Connecting the Method to the Traffic Circuit\n\n*Note on link & tools:* The direct scraping payload for this interaction did not return raw contents for `https://youtube.com/shorts/PXpujJZ_MWA` within this specific prompt frame (building on our prev"
-    },
     {
       "at": "2026-11-21T17:39:09+00:00",
       "topic": "Задача #94: CMD: TIM: [Тим] Как сделать такой роутер самостоятельно для России ? Чтобы работали американские сервисы как этом те | PROJ: Вхо",
@@ -707,6 +701,12 @@
       "topic": "https://youtube.com/shorts/6EMZ5GWt0q0?is=W_F2LA0BsHkHfbj_ learn what it is and how can we impl",
       "insight": "Изучено (Проект: Позновалка): «How to delegate like a $100M CEO - YouTube». Ключевое: YouTube видео/Short: «How to delegate like a $100M CEO» · Канал: Dan Martell (https://www.youtube.com/@danmartell) | How to delegate like a $100M CEO",
       "source": "https://youtube.com/shorts/6EMZ5GWt0q0?is=W_F2LA0BsHkHfbj_"
+    },
+    {
+      "at": "2026-11-30T23:05:46+00:00",
+      "topic": "Dan Martell: AI-стратегии по уровням дохода ($35K, $100K, $1M+)",
+      "insight": "Изучено (ИИ-Стратегия & Доход): «- YouTube». Ключевое: YouTube видео/Short: «How to make more money with AI (for every income level)» · Канал: Dan Martell (https://www.youtube.com/@danmartell) | Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+      "source": "https://youtu.be/Hgd1rxrIYGM"
     }
   ],
   "projects": {
@@ -862,13 +862,6 @@
     }
   },
   "recent_events": [
-    {
-      "at": "2026-11-17T23:58:58+00:00",
-      "kind": "study_skip",
-      "issue": null,
-      "url": "https://tbank-online.com/baf/6eNKZud3qzd.",
-      "summary": "URL недоступен: https://tbank-online.com/baf/6eNKZud3qzd. (HTTP Error 404: Not Found)"
-    },
     {
       "at": "2026-11-17T23:59:00+00:00",
       "kind": "cloud_study",
@@ -1421,6 +1414,13 @@
       "issue": null,
       "url": "https://youtube.com/shorts/6EMZ5GWt0q0?is=W_F2LA0BsHkHfbj_",
       "summary": "Изучен материал (structured-cloud-analyzer): https://youtube.com/shorts/6EMZ5GWt0q0?is=W_F2LA0BsHkHfbj_ learn what it is and how can we impl"
+    },
+    {
+      "at": "2026-11-30T23:05:46+00:00",
+      "kind": "cloud_study",
+      "issue": null,
+      "url": "https://youtu.be/Hgd1rxrIYGM",
+      "summary": "Изучен материал (structured-cloud-analyzer): Dan Martell: AI-стратегии по уровням дохода ($35K, $100K, $1M+)"
     }
   ],
   "failed_urls": {
