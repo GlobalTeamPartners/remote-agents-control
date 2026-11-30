@@ -1,7 +1,7 @@
 {
   "version": "34.3",
-  "updated_at": "2026-11-29T22:44:18+00:00",
-  "cycle_count": 186,
+  "updated_at": "2026-11-30T01:03:33+00:00",
+  "cycle_count": 187,
   "processed_triggers": [
     "issue:47:auto:6823241610",
     "issue:48:auto:6823241003",
@@ -74,7 +74,9 @@
     "issue:127:comment:open",
     "issue:132:comment:open",
     "issue:133:comment:open",
-    "issue:134:comment:open"
+    "issue:134:comment:open",
+    "issue:138:auto:7263908188",
+    "issue:139:auto:7263907656"
   ],
   "studied_urls": [
     "https://t.me/lermontovplusbot?start=aliashirani",
@@ -185,28 +187,11 @@
     "https://www.facebook.com/share/v/19sbi5mvuC/",
     "https://youtu.be/NhqSuQPPvbg?is=BolUfgmpvbs9dU-h",
     "https://exponentialtraffic.com/dfy?gc_id=24276174909&h_ga_id=199975383066&h_ad_id=825831980795&h_keyword_id=&h_keyword=&h_placement=youtube.com&gad_source=2&gad_campaignid=24276174909",
-    "https://dmitri-kovpak.online/?tgclid=ozlH9VHANg5E7Fg_OAtX-4jrZTr7uEOA-045Ey2hQGk"
+    "https://dmitri-kovpak.online/?tgclid=ozlH9VHANg5E7Fg_OAtX-4jrZTr7uEOA-045Ey2hQGk",
+    "http://FTD.team",
+    "https://youtube.com/shorts/hRdxDtdz6RA?is=GJ9t98y5nuWZTIx4"
   ],
   "learned_facts": [
-    {
-      "id": "fact-dir-v343-iss91",
-      "ts": "2026-11-20T20:02:31.784522Z",
-      "project": "Traffic",
-      "issue": 91,
-      "summary": "https://www.instagram.com/reel/DdU3ZaFTFC7/?fqnt=MXM0YjdjNW5sMWNpcw==: ### Analysis of the Instagram Reel (Autopolis AI City Simulation)\n\n**Extracted URL Data:**\n*   **Final URL:** `https://www.instagram.com/reel/DdU3ZaFTFC7/`\n*   **Title/Creator:** `massive.manas.exe` (Manas)\n*   **Core Concept:** \"AUTOPOLIS — AI City | AI Cyber City\". A simulation"
-    },
-    {
-      "at": "2026-11-21T00:17:52+00:00",
-      "topic": "Задача #87: CMD: TIM: [Тим] https://youtube.com/shorts/PXpujJZ_MWA?is=1S1py850MRT8Dlrm | PROJ: Главный Штаб",
-      "insight": "⚛️ **Antigravity 2.31 Cloud (Облачный Совет Агентов 24/7 (Hydrogen)) — структурированный разбор 24/7**\n\n**Задача:** CMD: TIM: [Тим] https://youtube.com/shorts/PXpujJZ_MWA?is=1S1py850MRT8Dlrm | PROJ: Главный Штаб\n\n**Изученные источники и извлечённые факты:**\n- 🔗 **China launches advanced open-source AI beating Anthropic and #OpenAI #opensourceAI #AIinnovation - YouTube** (`https://youtube.com/shorts/PXpujJZ_MWA?is=1S1py850MRT8Dlrm`)\n  > YouTube ви",
-      "source": "issue #87"
-    },
-    {
-      "at": "2026-11-21T00:17:55+00:00",
-      "topic": "https://www.instagram.com/p/Df2vZaXE7RH/?img_index=4&cnvx=MTR6NGk1MXc0NTllZw==",
-      "insight": "Изучено (Проект: Traffic): «Instagram». Ключевое: ythemark on November 17, 2026",
-      "source": "https://www.instagram.com/p/Df2vZaXE7RH/?img_index=4&cnvx=MTR6NGk1MXc0NTllZw=="
-    },
     {
       "id": "fact-dir-v343-iss92",
       "ts": "2026-11-21T02:02:18.258568Z",
@@ -704,6 +689,24 @@
       "topic": "Что он предлагает как мы можем это о чём он говорит применить для нас — контекст: Практикум для селлеров в Москве\nhttps://dmitri-kovpak.onli",
       "insight": "Изучено (Проект: Traffic): «Практикум для селлеров в Москве». Ключевое: Крупнейший практикум в России для селлеров от селлеров",
       "source": "https://dmitri-kovpak.online/?tgclid=ozlH9VHANg5E7Fg_OAtX-4jrZTr7uEOA-045Ey2hQGk"
+    },
+    {
+      "at": "2026-11-30T01:03:36+00:00",
+      "topic": "Задача #138: CMD: TIM: [Тим] Практикум для селлеров в Москве\nhttps://dmitri-kovpak.online/?tgclid=ozlH9VHANg5E7Fg_OAtX-4jrZTr7uEOA-045Ey2hQG",
+      "insight": "⚛️ **Antigravity 2.31 Cloud (Облачный Совет Агентов 24/7 (Hydrogen)) — структурированный разбор 24/7**\n\n**Задача:** CMD: TIM: [Тим] Практикум для селлеров в Москве\nhttps://dmitri-kovpak.online/?tgclid=ozlH9VHANg5E7Fg_OAtX-4jrZTr7uEOA-045Ey2hQGk | PROJ: Traffic\n\n**Изученные источники и извлечённые факты:**\n- 🔗 **Практикум для селлеров в Москве** (`https://dmitri-kovpak.online/?tgclid=ozlH9VHANg5E7Fg_OAtX-4jrZTr7uEOA-045Ey2hQGk`)\n  > Крупнейший пра",
+      "source": "issue #138"
+    },
+    {
+      "at": "2026-11-30T01:03:38+00:00",
+      "topic": "Задача #139: CMD: TIM: [Тим] http://FTD.team\nИзучи и создай план для нас как мы можем делать тоже самое | PROJ: Traffic",
+      "insight": "⚛️ **Antigravity 2.31 Cloud (Облачный Совет Агентов 24/7 (Hydrogen)) — структурированный разбор 24/7**\n\n**Задача:** CMD: TIM: [Тим] http://FTD.team\nИзучи и создай план для нас как мы можем делать тоже самое | PROJ: Traffic\n\n**Изученные источники и извлечённые факты:**\n- 🔗 **FTD.team — маркетинговое агентство полного цикла** (`http://FTD.team`)\n  > FTD.team — маркетинговое агентство полного цикла: закупка трафика в Facebook, Google и TikTok, свои ",
+      "source": "issue #139"
+    },
+    {
+      "at": "2026-11-30T01:03:40+00:00",
+      "topic": "https://youtube.com/shorts/hRdxDtdz6RA?is=GJ9t98y5nuWZTIx4 30 skills 4 you to install!",
+      "insight": "Изучено (Проект: antigravity): «Screenshot this and give it to your AI - YouTube». Ключевое: YouTube видео/Short: «Screenshot this and give it to your AI» · Канал: Dan Martell (https://www.youtube.com/@danmartell) | Screenshot this and give it to your AI",
+      "source": "https://youtube.com/shorts/hRdxDtdz6RA?is=GJ9t98y5nuWZTIx4"
     }
   ],
   "projects": {
@@ -859,27 +862,6 @@
     }
   },
   "recent_events": [
-    {
-      "at": "2026-11-17T21:42:57+00:00",
-      "kind": "cloud_task_executed",
-      "issue": 75,
-      "url": null,
-      "summary": "#75 (Облачный Совет Агентов 24/7 (Hydrogen) / structured-cloud-analyzer): CMD: TIM: https://youtube.com/shorts/RVXro2c7tyE?is=9OEq41oDsBNftSjl study and implement it to our favor. | PROJ: Входящие_Офис"
-    },
-    {
-      "at": "2026-11-17T21:44:55+00:00",
-      "kind": "cloud_task_executed",
-      "issue": 73,
-      "url": null,
-      "summary": "#73 (Облачный Совет Агентов 24/7 (Hydrogen) / structured-cloud-analyzer): CMD: TIM: https://univerus.ai/lp/dohodnye-sajty/start?gcpc=e5a65&utm_source=youtube.in-stream&utm_medium=dohodnye-sajty&utm_campaign=uniai_2026&utm_co | PROJ: Входящие_Офис"
-    },
-    {
-      "at": "2026-11-17T21:45:24+00:00",
-      "kind": "cloud_task_executed",
-      "issue": 72,
-      "url": null,
-      "summary": "#72 (Облачный Совет Агентов 24/7 (Hydrogen) / structured-cloud-analyzer): CMD: TIM: Claude is paying to learn the skills how much? How can I make money by learning? | PROJ: Входящие_Офис"
-    },
     {
       "at": "2026-11-17T21:46:25+00:00",
       "kind": "cloud_task_executed",
@@ -1418,6 +1400,27 @@
       "issue": null,
       "url": "https://dmitri-kovpak.online/?tgclid=ozlH9VHANg5E7Fg_OAtX-4jrZTr7uEOA-045Ey2hQGk",
       "summary": "Изучен материал (structured-cloud-analyzer): Что он предлагает как мы можем это о чём он говорит применить для нас — контекст: Практикум для селлеров в Москве\nhttps://dmitri-kovpak.onli"
+    },
+    {
+      "at": "2026-11-30T01:03:36+00:00",
+      "kind": "cloud_task_executed",
+      "issue": 138,
+      "url": null,
+      "summary": "#138 (Облачный Совет Агентов 24/7 (Hydrogen) / structured-cloud-analyzer): CMD: TIM: [Тим] Практикум для селлеров в Москве\nhttps://dmitri-kovpak.online/?tgclid=ozlH9VHANg5E7Fg_OAtX-4jrZTr7uEOA-045Ey2hQGk | PROJ: Traffic"
+    },
+    {
+      "at": "2026-11-30T01:03:38+00:00",
+      "kind": "cloud_task_executed",
+      "issue": 139,
+      "url": null,
+      "summary": "#139 (Облачный Совет Агентов 24/7 (Hydrogen) / structured-cloud-analyzer): CMD: TIM: [Тим] http://FTD.team\nИзучи и создай план для нас как мы можем делать тоже самое | PROJ: Traffic"
+    },
+    {
+      "at": "2026-11-30T01:03:40+00:00",
+      "kind": "cloud_study",
+      "issue": null,
+      "url": "https://youtube.com/shorts/hRdxDtdz6RA?is=GJ9t98y5nuWZTIx4",
+      "summary": "Изучен материал (structured-cloud-analyzer): https://youtube.com/shorts/hRdxDtdz6RA?is=GJ9t98y5nuWZTIx4 30 skills 4 you to install!"
     }
   ],
   "failed_urls": {
