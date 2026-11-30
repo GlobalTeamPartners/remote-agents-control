@@ -1165,5 +1165,22 @@
       "transport": "fallback",
       "summary": "Изучено (Проект: Позновалка): «How to delegate like a $100M CEO - YouTube». Ключевое: YouTube видео/Short: «How to delegate like a $100M CEO» · Канал: Dan Martell (https://www.youtube.com/@danmartell) | How to delegate like a $100M CEO"
     }
+  },
+  {
+    "at": "2026-11-30T23:05:51+00:00",
+    "source": "github_actions_cloud_24_7",
+    "version": "34.3",
+    "model_engine": "structured-cloud-analyzer (добавьте GEMINI_API_KEY в GitHub Secrets)",
+    "active_tier": "argon",
+    "cycle": 191,
+    "tasks": [],
+    "study": {
+      "title": "Dan Martell: AI-стратегии по уровням дохода ($35K, $100K, $1M+)",
+      "url": "https://youtu.be/Hgd1rxrIYGM",
+      "model": "structured-cloud-analyzer",
+      "tier": "argon",
+      "transport": "fallback",
+      "summary": "Изучено (ИИ-Стратегия & Доход): «- YouTube». Ключевое: YouTube видео/Short: «How to make more money with AI (for every income level)» · Канал: Dan Martell (https://www.youtube.com/@danmartell) | Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube"
+    }
   }
 ]
