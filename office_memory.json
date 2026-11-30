@@ -1,6 +1,6 @@
 {
   "version": "34.3",
-  "updated_at": "2026-11-30T09:50:51+00:00",
+  "updated_at": "2026-11-30T17:14:36.963735Z",
   "cycle_count": 189,
   "processed_triggers": [
     "issue:47:auto:6823241610",
@@ -707,6 +707,13 @@
       "topic": "https://youtube.com/shorts/6EMZ5GWt0q0?is=W_F2LA0BsHkHfbj_ learn what it is and how can we impl",
       "insight": "Изучено (Проект: Позновалка): «How to delegate like a $100M CEO - YouTube». Ключевое: YouTube видео/Short: «How to delegate like a $100M CEO» · Канал: Dan Martell (https://www.youtube.com/@danmartell) | How to delegate like a $100M CEO",
       "source": "https://youtube.com/shorts/6EMZ5GWt0q0?is=W_F2LA0BsHkHfbj_"
+    },
+    {
+      "id": "fact-dir-v343-iss145",
+      "ts": "2026-11-30T17:14:35.705518Z",
+      "project": "Traffic",
+      "issue": 145,
+      "summary": "https://youtube.com/shorts/CBQsuB4m06c?si=-42SsriC0kfP6wMZ: Приветствую, `@true1team`! На связи **Тим**, Личный ИИ-Директор в Global Spirit Group (Контур: *Traffic*).\n\nРазбираю задачу **#145**. Исходя из извлечённых данных по ссылке, перед нами видео Patrick Dang: **«If I had to land a $3,000 client in 30 days with Claude, here's exactly "
     }
   ],
   "projects": {
