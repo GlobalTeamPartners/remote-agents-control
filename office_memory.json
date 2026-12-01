@@ -1,6 +1,6 @@
 {
   "version": "34.3",
-  "updated_at": "2026-12-01T15:42:26+00:00",
+  "updated_at": "2026-12-01T15:42:26.617891Z",
   "cycle_count": 193,
   "processed_triggers": [
     "issue:47:auto:6823241610",
@@ -708,6 +708,13 @@
       "topic": "Anthropic только что УНИЧТОЖИЛ причину ПОЛЬЗОВАТЬСЯ Claude.",
       "insight": "Изучено (Проект: Главный Штаб): «- YouTube». Ключевое: YouTube видео/Short: «Anthropic только что УНИЧТОЖИЛ причину ПОЛЬЗОВАТЬСЯ Claude.» · Канал: ИИ МАСТОДОНТ (https://www.youtube.com/@aiBoomb) | Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
       "source": "https://youtu.be/I-lJCF2HPSA"
+    },
+    {
+      "id": "fact-dir-v343-iss146",
+      "ts": "2026-12-01T15:42:24.781251Z",
+      "project": "Главный Штаб",
+      "issue": 146,
+      "summary": "https://youtube.com/shorts/DXLX0v6-APo?is=lQcFxU-cMyV5cv5O: Власлав, Тим на связи. Главный Штаб, Задача #146.\n\n### 1. Анализ источника (YouTube Short)\nПо данным извлечённых метаданных (`og:title` / `og:description` от канала Leo Marchetti), ролик посвящён теме: **«China launches fastest open source AI with multi-task phone automation»** ("
     }
   ],
   "projects": {
