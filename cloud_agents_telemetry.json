@@ -4,17 +4,17 @@
   "orchestrator_mode": "Antigravity 2.31 (Argon <-> Carbon <-> Hydrogen + 8-Layer Guard)",
   "model_engine": "structured-cloud-analyzer (добавьте GEMINI_API_KEY в GitHub Secrets)",
   "provider": "structured_fallback",
-  "active_tier": "argon",
+  "active_tier": "hydrogen",
   "transport": "fallback",
   "llm_ready": false,
-  "local_daemon_online": true,
-  "last_cycle_iso": "2026-11-30T23:05:47+00:00",
-  "cycle_count": 191,
+  "local_daemon_online": false,
+  "last_cycle_iso": "2026-12-01T11:46:32+00:00",
+  "cycle_count": 192,
   "event": "schedule",
   "tasks_executed_this_cycle": 0,
   "studied_this_cycle": true,
   "memory_facts_count": 80,
-  "studied_urls_count": 113,
+  "studied_urls_count": 114,
   "failed_urls_count": 14,
   "projects_synced_count": 25,
   "eval_stats": {
@@ -24,11 +24,13 @@
     "rag_facts_injected": 0,
     "llm_calls_attempted": 1,
     "llm_live_ok": false,
-    "last_llm_error": "openai/gpt-4o [github_models]: Expecting value: line 1 column 1 (char 0)"
+    "last_llm_error": "openai/gpt-4o-mini [github_models]: Expecting value: line 1 column 1 (char 0)"
   },
   "bot_gate_mode": "request_only_by_@unityspiritpartners",
   "tg_offline_fallback": {
-    "polled": false,
-    "reason": "local_daemon_online"
+    "polled": true,
+    "updates": 0,
+    "handled": 0,
+    "created_issues": []
   }
 }
