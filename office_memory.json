@@ -1,6 +1,6 @@
 {
   "version": "34.3",
-  "updated_at": "2026-12-01T16:44:23+00:00",
+  "updated_at": "2026-12-01T17:14:54.173179Z",
   "cycle_count": 199,
   "processed_triggers": [
     "issue:47:auto:6823241610",
@@ -715,6 +715,13 @@
       "project": "Главный Штаб",
       "issue": 146,
       "summary": "https://youtube.com/shorts/DXLX0v6-APo?is=lQcFxU-cMyV5cv5O: Власлав, Тим на связи. Главный Штаб, Задача #146.\n\n### 1. Анализ источника (YouTube Short)\nПо данным извлечённых метаданных (`og:title` / `og:description` от канала Leo Marchetti), ролик посвящён теме: **«China launches fastest open source AI with multi-task phone automation»** ("
+    },
+    {
+      "id": "fact-dir-v343-iss144",
+      "ts": "2026-12-01T17:14:52.669563Z",
+      "project": "Alberta",
+      "issue": 144,
+      "summary": "Photorealistic full-length portrait of the exact woman from the reference image, preserving her precise facial features, likeness, and natural hand anatomy without distortion. She : 👑 **Директор Альберты на связи.** Задача **#144** зафиксирована. \n\nДля безупречной генерации фотореалистичного портрета (соединения лица с Фото 1 и премиального образа с мудборда Фото 2) я подготовил для вас **финальный структурированный промпт**. Его можно использова"
     }
   ],
   "projects": {
