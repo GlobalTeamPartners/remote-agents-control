@@ -1182,5 +1182,22 @@
       "transport": "fallback",
       "summary": "Изучено (ИИ-Стратегия & Доход): «- YouTube». Ключевое: YouTube видео/Short: «How to make more money with AI (for every income level)» · Канал: Dan Martell (https://www.youtube.com/@danmartell) | Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube"
     }
+  },
+  {
+    "at": "2026-12-01T11:46:35+00:00",
+    "source": "github_actions_cloud_24_7",
+    "version": "34.3",
+    "model_engine": "structured-cloud-analyzer (добавьте GEMINI_API_KEY в GitHub Secrets)",
+    "active_tier": "hydrogen",
+    "cycle": 192,
+    "tasks": [],
+    "study": {
+      "title": "Anthropic только что УНИЧТОЖИЛ причину ПОЛЬЗОВАТЬСЯ Claude.",
+      "url": "https://youtu.be/I-lJCF2HPSA",
+      "model": "structured-cloud-analyzer",
+      "tier": "hydrogen",
+      "transport": "fallback",
+      "summary": "Изучено (Проект: Главный Штаб): «- YouTube». Ключевое: YouTube видео/Short: «Anthropic только что УНИЧТОЖИЛ причину ПОЛЬЗОВАТЬСЯ Claude.» · Канал: ИИ МАСТОДОНТ (https://www.youtube.com/@aiBoomb) | Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTu"
+    }
   }
 ]
