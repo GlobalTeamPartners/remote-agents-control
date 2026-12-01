@@ -1,7 +1,7 @@
 {
   "version": "34.3",
-  "updated_at": "2026-11-30T23:05:42+00:00",
-  "cycle_count": 191,
+  "updated_at": "2026-12-01T11:46:23+00:00",
+  "cycle_count": 192,
   "processed_triggers": [
     "issue:47:auto:6823241610",
     "issue:48:auto:6823241003",
@@ -191,15 +191,10 @@
     "http://FTD.team",
     "https://youtube.com/shorts/hRdxDtdz6RA?is=GJ9t98y5nuWZTIx4",
     "https://youtube.com/shorts/6EMZ5GWt0q0?is=W_F2LA0BsHkHfbj_",
-    "https://youtu.be/Hgd1rxrIYGM"
+    "https://youtu.be/Hgd1rxrIYGM",
+    "https://youtu.be/I-lJCF2HPSA"
   ],
   "learned_facts": [
-    {
-      "at": "2026-11-21T17:39:09+00:00",
-      "topic": "Задача #94: CMD: TIM: [Тим] Как сделать такой роутер самостоятельно для России ? Чтобы работали американские сервисы как этом те | PROJ: Вхо",
-      "insight": "⚛️ **Antigravity 2.31 Cloud (Облачный Совет Агентов 24/7 (Hydrogen)) — структурированный разбор 24/7**\n\n**Задача:** CMD: TIM: [Тим] Как сделать такой роутер самостоятельно для России ? Чтобы работали американские сервисы как этом те | PROJ: Входящие_Офис\n\n**Изученные источники и извлечённые факты:**\n- 🔗 **OpenAI | Research & Deployment** (`https://openai.com`)\n  > We believe our research will eventually lead to artificial general intelligence, a ",
-      "source": "issue #94"
-    },
     {
       "at": "2026-11-21T15:37:26+00:00",
       "topic": "https://www.instagram.com/reel/DdU3ZaFTFC7/?fqnt=MXM0YjdjNW5sMWNpcw==",
@@ -707,6 +702,12 @@
       "topic": "Dan Martell: AI-стратегии по уровням дохода ($35K, $100K, $1M+)",
       "insight": "Изучено (ИИ-Стратегия & Доход): «- YouTube». Ключевое: YouTube видео/Short: «How to make more money with AI (for every income level)» · Канал: Dan Martell (https://www.youtube.com/@danmartell) | Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
       "source": "https://youtu.be/Hgd1rxrIYGM"
+    },
+    {
+      "at": "2026-12-01T11:46:31+00:00",
+      "topic": "Anthropic только что УНИЧТОЖИЛ причину ПОЛЬЗОВАТЬСЯ Claude.",
+      "insight": "Изучено (Проект: Главный Штаб): «- YouTube». Ключевое: YouTube видео/Short: «Anthropic только что УНИЧТОЖИЛ причину ПОЛЬЗОВАТЬСЯ Claude.» · Канал: ИИ МАСТОДОНТ (https://www.youtube.com/@aiBoomb) | Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+      "source": "https://youtu.be/I-lJCF2HPSA"
     }
   ],
   "projects": {
@@ -862,13 +863,6 @@
     }
   },
   "recent_events": [
-    {
-      "at": "2026-11-17T23:59:00+00:00",
-      "kind": "cloud_study",
-      "issue": null,
-      "url": "https://join-tech.ru",
-      "summary": "Изучен материал (structured-cloud-analyzer): Модель JoinTECH (Андрей Беловолов) — План для Global Plus"
-    },
     {
       "at": "2026-11-18T06:56:30+00:00",
       "kind": "cloud_task_executed",
@@ -1421,6 +1415,13 @@
       "issue": null,
       "url": "https://youtu.be/Hgd1rxrIYGM",
       "summary": "Изучен материал (structured-cloud-analyzer): Dan Martell: AI-стратегии по уровням дохода ($35K, $100K, $1M+)"
+    },
+    {
+      "at": "2026-12-01T11:46:31+00:00",
+      "kind": "cloud_study",
+      "issue": null,
+      "url": "https://youtu.be/I-lJCF2HPSA",
+      "summary": "Изучен материал (structured-cloud-analyzer): Anthropic только что УНИЧТОЖИЛ причину ПОЛЬЗОВАТЬСЯ Claude."
     }
   ],
   "failed_urls": {
