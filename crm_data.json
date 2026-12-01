@@ -1,23 +1,7 @@
 {
-  "updated_at": "2026-12-01T15:44:21.704883Z",
+  "updated_at": "2026-12-01T16:59:54.429613Z",
   "version": "34.1",
   "knowledge_base": [
-    {
-      "id": "kb-1794795464727",
-      "issue": 73,
-      "saved_by_login": "true1team",
-      "saved_by_name": "@true1team",
-      "category": "Проект: Входящие_Офис",
-      "title": "TIM: https://univerus.ai/lp/dohodnye-sajty/start?gcpc=e5a65&utm_source=youtube.in-stream&utm_medium=dohodnye-sajty&utm_campai",
-      "source_url": "https://univerus.ai/lp/dohodnye-sajty/start?gcpc=e5a65&utm_source=youtube.in-stream&utm_medium=dohodnye-sajty&utm_campaign=uniai_2026&utm_co",
-      "secondary_url": "",
-      "images": [],
-      "date": "16.11.2026",
-      "summary": "https://univerus.ai/lp/dohodnye-sajty/start?gcpc=e5a65&utm_source=youtube.in-stream&utm_medium=dohodnye-sajty&utm_campaign=uniai_2026&utm_content=ds01&gad_source=2&gad_campaignid=2434718852\n• Title: Доходные сайты с платной подпиской — бесплатный онлайн-курс\n• URL Source: https://univerus.ai/lp/dohodnye-sajty/start?gcpc=e5a65\n• Бесплатный онлайн-курс · 3 дня\n• ## Создайте сайт с помощью ИИ и настройте платную подписку для своих клиентов\n• На бесплатном трёхдневном практикуме разберём, как создать полезный сайт без навыков программирования и продавать доступ к нему по подписке\n• ![Image 1: Бизнес-план доходного сайта на 1 миллион рублей — страницы PDF](https://univerus.ai/_next/image?url=%2Fbrand%2Fillustrations%2Fsites-business-plan-fan.webp&w=3840&q=75)\n• 🎁 Бизнес-план доходного сайта на 1 миллион рублей — в подарок\n• каждый эфир 1,5–2 часа",
-      "action_items": [
-        "Сохранено в облако GitHub CRM и папку Входящие_Офис"
-      ]
-    },
     {
       "id": "kb-1794794620849",
       "issue": 72,
@@ -1930,6 +1914,15 @@
       "source_url": "https://youtube.com/shorts/DXLX0v6-APo?is=lQcFxU-cMyV5cv5O",
       "summary": "Власлав, Тим на связи. Главный Штаб, Задача #146.\n\n### 1. Разбор запроса и контекста\n* **Источник:** YouTube Short от канала Leo Marchetti — *«China launches fastest open source AI with multi-task phone automation»* (быстрые open-source ИИ-решения из Китая с возможностью многозадачной автоматизации на телефонах / десктопах).\n* **Задача:** Подключить аналогичные возможности (быстрый локальный/открытый ИИ с автоматизацией) на систему компьютера в контуре «Антигравити» (наш рабочий ИИ-стек / локальное окружение).\n\n---\n\n### 2. Техническая реальность и статус интеграции\nКритическое правило офиса: я",
       "updated_at": "2026-12-01T15:44:19.536580Z"
+    },
+    {
+      "id": "kb-bot-1796144392",
+      "issue": "Bot",
+      "category": "Проект: Alberta",
+      "title": "Telegram вложение (Фото) от @aliashirani",
+      "source_url": "",
+      "summary": "Файл сохранён в Офис: 01_Необработанное/media/tg_8420_photo.jpg\n\nРаспознано:\n1) На светло-бежевом фоне представлены элементы женского гардероба и аксессуары в золотисто-желтых и коричневых тонах: длинное облегающее атласное платье горчичного цвета с драпировкой на шее и длинным шлейфом, свисающим с плеча. Вокруг платья расположены: пара небольших круглых золотистых серег, футляр для помады и сама губная помада, прямоугольный темно-коричневый плетеный клатч с застежкой-ключом, широкий золотистый ажурный браслет, золотистое кольцо необычной формы и пара коричневых босоножек на каблуках с ремешка",
+      "updated_at": "2026-12-01T16:59:52.391560Z"
     }
   ],
   "global_plus_matrix": [
