@@ -1,23 +1,7 @@
 {
-  "updated_at": "2026-12-02T16:13:35.561864Z",
+  "updated_at": "2026-12-02T16:14:33.349250Z",
   "version": "34.1",
   "knowledge_base": [
-    {
-      "id": "kb-1794686156263",
-      "issue": 62,
-      "saved_by_login": "true1team",
-      "saved_by_name": "@true1team",
-      "category": "Проект: Входящие_Офис",
-      "title": "https://go.shadowpages.io/thealexanderlari-booking?utm_term=1322537527 изучи и подготовь план для создания такой системы мы р",
-      "source_url": "https://go.shadowpages.io/thealexanderlari-booking?utm_term=1322537527",
-      "secondary_url": "",
-      "images": [],
-      "date": "14.11.2026",
-      "summary": "https://go.shadowpages.io/thealexanderlari-booking?utm_term=1322537527 изучи и подготовь план для создания такой системы мы раннее создавали!\n• Title: Application Call To Build Your Shadow Pages Business - Shadow Pages Team\n• URL Source: https://go.shadowpages.io/thealexanderlari-booking\n• Final URL: https://calendly.com/shadow-pages/booking?utm_source=instagram&utm_medium=promo&utm_campaign=thealexanderlari&month=2026-11\n• Published Time: Wed, 10 Sep 2025 21:05:01 GMT\n• Warning: This page maybe not yet fully loaded, consider explicitly specify a timeout.\n• Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.\n• **Please select your preferred date and time down below to book your application call.**\n• If there are any other financial decision makers, please**make sure they attend the call with you.**",
-      "action_items": [
-        "Сохранено в облако GitHub CRM и папку Входящие_Офис"
-      ]
-    },
     {
       "id": "kb-1794667484571",
       "issue": 61,
@@ -1909,6 +1893,15 @@
       "source_url": "",
       "summary": "Файл сохранён в Офис: 01_Необработанное/media/tg_8483_photo.jpg\n\nРаспознано:\n1) На изображении вертикальный скриншот экрана смартфона. Интерфейс мессенджера Telegram: тёмная тема интерфейса, чат с ботом «Alberta». В нижней части экрана открыта цифрово-буквенная клавиатура кириллической раскладки (РФ) с цифровым рядом сверху и дополнительными символами. Вверху отображается системная строка состояния с часами (17:37), иконками уровня сигнала, Wi-Fi и заряда батареи (52%).\n\n2) Текст на экране:\n«19:13 ... Те ...\nЛичности (8 быстрых вопросов)\nAlberta\nбот\n...ервую окупку 19:13\nВопрос 1 из 8 • Ваша п",
       "updated_at": "2026-12-02T16:13:33.954094Z"
+    },
+    {
+      "id": "kb-bot-148",
+      "issue": 148,
+      "category": "Проект: Alberta",
+      "title": "Сделай так, чтобы весь текст был виден — контекст: ",
+      "source_url": "",
+      "summary": "Здравия, Альберта! (@aliashirani) \n\nПринял задачу: сделать так, чтобы **весь текст был полностью виден** на изображении (корректировка контекста генерации по задаче **#144**). \n\nКогда генеративная модель (Midjourney, Stable Diffusion, DALL-E) пытается встроить текст на картинку (например, слоган, заголовок карточки или цитату), она часто сбивается, обрезает буквы, «съедает» края или превращает слова в нечитаемую «кашу». \n\n### Инженерное решение для задачи #144 (чтобы текст был виден на 100%):\n\n1. **Коррекция текстового промпта (Prompt Engineering):**\n   * Вместо того чтобы полагаться на генера",
+      "updated_at": "2026-12-02T16:14:31.842902Z"
     }
   ],
   "global_plus_matrix": [
