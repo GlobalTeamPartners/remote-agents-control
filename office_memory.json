@@ -1,7 +1,7 @@
 {
   "version": "34.3",
-  "updated_at": "2026-12-02T06:38:53.257641Z",
-  "cycle_count": 200,
+  "updated_at": "2026-12-02T10:02:25+00:00",
+  "cycle_count": 201,
   "processed_triggers": [
     "issue:47:auto:6823241610",
     "issue:48:auto:6823241003",
@@ -192,27 +192,10 @@
     "https://youtube.com/shorts/hRdxDtdz6RA?is=GJ9t98y5nuWZTIx4",
     "https://youtube.com/shorts/6EMZ5GWt0q0?is=W_F2LA0BsHkHfbj_",
     "https://youtu.be/Hgd1rxrIYGM",
-    "https://youtu.be/I-lJCF2HPSA"
+    "https://youtu.be/I-lJCF2HPSA",
+    "https://youtu.be/I-lJCF2HPSA?is=78ZDOQJpolH1nkL9"
   ],
   "learned_facts": [
-    {
-      "at": "2026-11-21T15:37:26+00:00",
-      "topic": "https://www.instagram.com/reel/DdU3ZaFTFC7/?fqnt=MXM0YjdjNW5sMWNpcw==",
-      "insight": "Изучено (Проект: Traffic): «Instagram». Ключевое: 21K likes, 649 comments - massive.manas.exe on September 15, 2026: \"I built a city for 50 AI agents. Then I let them run it. Welcome to AUTOPOLIS — AI City | AI Cyber City Inside MAIN TOWER every agent has a job. Inside THE INSTITUTE they study and graduate — CINDER, QUILL, CARILLON got hired same day. This is an AI Ag",
-      "source": "https://www.instagram.com/reel/DdU3ZaFTFC7/?fqnt=MXM0YjdjNW5sMWNpcw=="
-    },
-    {
-      "at": "2026-11-21T21:10:14+00:00",
-      "topic": "Задача #93: CMD: TIM: [Тим] Study and let's connect this method | PROJ: Traffic",
-      "insight": "⚛️ **Antigravity 2.31 Cloud (Облачный Совет Агентов 24/7 (Hydrogen)) — структурированный разбор 24/7**\n\n**Задача:** CMD: TIM: [Тим] Study and let's connect this method | PROJ: Traffic\n\n**Прикладной план и внедрение (Argon ↔ Carbon ↔ Hydrogen):**\n1. Контекст задачи и извлечённые материалы сохранены в облачную память офиса (`office_memory.json`).\n2. Оцените применимость для ключевых воронок (B2B AI Voice AltaDesk / Traffic / COMSS AI 2.0 / 12 Mini ",
-      "source": "issue #93"
-    },
-    {
-      "at": "2026-11-21T21:10:15+00:00",
-      "topic": "Задача #91: CMD: TIM: [Тим] https://www.instagram.com/reel/DdU3ZaFTFC7/?fqnt=MXM0YjdjNW5sMWNpcw== | PROJ: Traffic",
-      "insight": "⚛️ **Antigravity 2.31 Cloud (Облачный Совет Агентов 24/7 (Hydrogen)) — структурированный разбор 24/7**\n\n**Задача:** CMD: TIM: [Тим] https://www.instagram.com/reel/DdU3ZaFTFC7/?fqnt=MXM0YjdjNW5sMWNpcw== | PROJ: Traffic\n\n**Изученные источники и извлечённые факты:**\n- 🔗 **Instagram** (`https://www.instagram.com/reel/DdU3ZaFTFC7/?fqnt=MXM0YjdjNW5sMWNpcw==`)\n  > 21K likes, 649 comments - massive.manas.exe on September 15, 2026: \"I built a city for 50 ",
-      "source": "issue #91"
-    },
     {
       "at": "2026-11-21T21:10:17+00:00",
       "topic": "https://univerus.ai/",
@@ -722,6 +705,12 @@
       "project": "Alberta",
       "issue": 144,
       "summary": "Photorealistic full-length portrait of the exact woman from the reference image, preserving her precise facial features, likeness, and natural hand anatomy without distortion. She : 👑 **Директор Альберты на связи.** Задача **#144** зафиксирована. \n\nДля безупречной генерации фотореалистичного портрета (соединения лица с Фото 1 и премиального образа с мудборда Фото 2) я подготовил для вас **финальный структурированный промпт**. Его можно использова"
+    },
+    {
+      "at": "2026-12-02T10:02:28+00:00",
+      "topic": "https://youtu.be/I-lJCF2HPSA?is=78ZDOQJpolH1nkL9",
+      "insight": "Изучено (Проект: Главный Штаб): «- YouTube». Ключевое: YouTube видео/Short: «Anthropic только что УНИЧТОЖИЛ причину ПОЛЬЗОВАТЬСЯ Claude.» · Канал: ИИ МАСТОДОНТ (https://www.youtube.com/@aiBoomb) | Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+      "source": "https://youtu.be/I-lJCF2HPSA?is=78ZDOQJpolH1nkL9"
     }
   ],
   "projects": {
@@ -877,13 +866,6 @@
     }
   },
   "recent_events": [
-    {
-      "at": "2026-11-18T06:56:30+00:00",
-      "kind": "cloud_task_executed",
-      "issue": 79,
-      "url": null,
-      "summary": "#79 (Облачный Совет Агентов 24/7 (Hydrogen) / structured-cloud-analyzer): CMD: TIM: [Тим] https://www.outsource.gov.uz/en?fbclid=IwVERTSAVpyANleHRuA2FlbQIxMABwZG9mBXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH30T3Y | PROJ: Главный Штаб"
-    },
     {
       "at": "2026-11-18T06:56:34+00:00",
       "kind": "study_skip",
@@ -1436,6 +1418,13 @@
       "issue": null,
       "url": "https://youtu.be/I-lJCF2HPSA",
       "summary": "Изучен материал (structured-cloud-analyzer): Anthropic только что УНИЧТОЖИЛ причину ПОЛЬЗОВАТЬСЯ Claude."
+    },
+    {
+      "at": "2026-12-02T10:02:28+00:00",
+      "kind": "cloud_study",
+      "issue": null,
+      "url": "https://youtu.be/I-lJCF2HPSA?is=78ZDOQJpolH1nkL9",
+      "summary": "Изучен материал (structured-cloud-analyzer): https://youtu.be/I-lJCF2HPSA?is=78ZDOQJpolH1nkL9"
     }
   ],
   "failed_urls": {
