@@ -1,6 +1,6 @@
 {
   "version": "34.3",
-  "updated_at": "2026-12-02T12:22:38+00:00",
+  "updated_at": "2026-12-02T12:22:33.401327Z",
   "cycle_count": 202,
   "processed_triggers": [
     "issue:47:auto:6823241610",
@@ -711,6 +711,13 @@
       "topic": "https://youtu.be/I-lJCF2HPSA?is=78ZDOQJpolH1nkL9",
       "insight": "Изучено (Проект: Главный Штаб): «- YouTube». Ключевое: YouTube видео/Short: «Anthropic только что УНИЧТОЖИЛ причину ПОЛЬЗОВАТЬСЯ Claude.» · Канал: ИИ МАСТОДОНТ (https://www.youtube.com/@aiBoomb) | Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
       "source": "https://youtu.be/I-lJCF2HPSA?is=78ZDOQJpolH1nkL9"
+    },
+    {
+      "id": "fact-dir-v343-iss147",
+      "ts": "2026-12-02T12:22:32.072101Z",
+      "project": "Traffic",
+      "issue": 147,
+      "summary": "DeepSeek Harness: установка на Windows, macOS и Linux, подключение моделей и расход токенов / Хабр https://habr.com/ru/articles/1114310/: Приветствую, `@true1team`! На связи **Тим**, Личный ИИ-Директор в Global Spirit Group (Контур: *Traffic*).\n\nРазбираю твою задачу **#147** по материалу с Хабра о **DeepSeek Harness (команда `dsh`)** — открытом ИИ-агенте от DeepSeek под лицензией MIT.\n\n### Экспертный разбор статьи "
     }
   ],
   "projects": {
