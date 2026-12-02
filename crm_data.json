@@ -1,23 +1,7 @@
 {
-  "updated_at": "2026-12-02T19:15:01.295859Z",
+  "updated_at": "2026-12-02T19:15:16.294871Z",
   "version": "34.1",
   "knowledge_base": [
-    {
-      "id": "kb-1794603176871",
-      "issue": 56,
-      "saved_by_login": "true1team",
-      "saved_by_name": "@true1team",
-      "category": "Проект: Входящие_Офис",
-      "title": "TIM: https://www.comss.ru/page.php?id=22854 изучи как это применить для нашей офисной системы для улучшения",
-      "source_url": "https://www.comss.ru/page.php?id=22854",
-      "secondary_url": "",
-      "images": [],
-      "date": "13.11.2026",
-      "summary": "https://www.comss.ru/page.php?id=22854 изучи как это применить для нашей офисной системы для улучшения\n• Title: Приложение COMSS AI 2.0 получило поддержку Google Antigravity\n• URL Source: https://www.comss.ru/page.php?id=22854\n• Published Time: 2026-11-12T23:02:00+03:00\n• 12 ноября вышла версия COMSS AI 2.0 для Windows. В ней появилась поддержка [Google Antigravity](https://www.comss.ru/page.php?id=22853) – платформы Google для разработки [программ](https://www.comss.ru/page.php?id=22854#) с помощью ИИ-агентов. Antigravity, как и остальные возможности приложения, доступен в бесплатном пробном периоде. Кроме того, оплаченную подписку теперь можно восстановить по номеру платежа, например после переустановки Windows.\n• ![Image 1: Окно COMSS AI 2.0.3: режим Comss AI включён, пункт «Comss.one DNS для программ без поддержки прокси» со списком ChatGPT, Codex, Antigravity, Cursor и Copilot](blob:http://localhost/4e9e1002e91ab485b8457f6f57173df7)_Google Antigravity и COMSS AI 2.0.3 с включённым режимом Comss AI на тестовом ПК. Изображение: Comss.ru_\n• ### Что изменилось во второй версии\n• антивирус Касперского\n• COMSS AI открывает доступ из России к ChatGPT, Claude, Gemini и другим ИИ-сервисам и инструментам разработки. Во второй версии приложение переписано на WinUI 3 (Windows App SDK) вместо Electron. .NET и Windows App SDK устанавливаются вместе с приложением. Версия ставится поверх 1.x с сохранением подписки и настроек, а дальше приложение обновляется автоматически.",
-      "action_items": [
-        "Сохранено в облако GitHub CRM и папку Входящие_Офис"
-      ]
-    },
     {
       "id": "kb-1794603113202",
       "issue": 55,
@@ -1871,6 +1855,15 @@
       "source_url": "https://www.threads.com/share/BAayhFVCDp",
       "summary": "Власлав, Тим на связи. Главный Штаб, Задача #153.\n\nПоскольку запрос пришел в виде знака вопроса (`?`) вместе со ссылкой на Threads (`https://www.threads.com/share/BAayhFVCDp`), а сервер Meta/Threads по этой ссылке отдает технический JSON-шаблон (`ScheduledServerJS`) без публичного текста поста, давай разберем ситуацию по аналогии с нашими предыдущими задачами по разбору контента из соцсетей (как в #149–#151).\n\n### 1. Анализ ссылки и ограничения доступа\nПрямой парсинг содержимого поста по ссылке `https://www.threads.com/share/BAayhFVCDp` заблокирован защитой платформы (динамический рендеринг Re",
       "updated_at": "2026-12-02T19:15:00.041220Z"
+    },
+    {
+      "id": "kb-bot-152",
+      "issue": 152,
+      "category": "Проект: Главный Штаб",
+      "title": "Что мне стоит изучить вместе с тобой их этой информации обучения\n\n[Привязанная ссылка для выполнения]: https://www.threads.com/share/BAayhFV",
+      "source_url": "https://www.threads.com/share/BAayhFVCDp",
+      "summary": "Власлав, Тим на связи. Главный Штаб, Задача #152.\n\n### 1. Анализ ссылки и ограничения доступа\nПо предоставленным ссылкам (`https://www.threads.com/share/BAayhFVCDp` и `https://www.threads.com/share/BAag3ctXZl`) сервер Threads отдаёт техническую JSON/HTML-разметку для динамического JS-рендеринга (`ScheduledServerJS`, `RunWWW`), из-за чего извлечь прямой текст постов автоматическими парсерами в чистом виде не удалось. Платформа Threads закрыта от прямого текстового скрапинга без авторизованных сессий.\n\n### 2. Что мы можем изучить и применить вместе в Главном Штабе\nПоскольку контент из Threads те",
+      "updated_at": "2026-12-02T19:15:14.779584Z"
     }
   ],
   "global_plus_matrix": [
