@@ -1,23 +1,7 @@
 {
-  "updated_at": "2026-12-03T15:08:18.854604Z",
+  "updated_at": "2026-12-03T15:29:28.748788Z",
   "version": "34.1",
   "knowledge_base": [
-    {
-      "id": "kb-1794513172891",
-      "issue": 53,
-      "saved_by_login": "true1team",
-      "saved_by_name": "@true1team",
-      "category": "Проект: Белый Доминикана",
-      "title": "TIM: Profitroom.com study learn copy system and let's implement make money! And give feedback in the spikebot unityspiritpart",
-      "source_url": "",
-      "secondary_url": "",
-      "images": [],
-      "date": "12.11.2026",
-      "summary": "Profitroom.com study learn copy system and let's implement make money! And give feedback in the spikebot unityspiritpartners unity business bot report how we make money",
-      "action_items": [
-        "Сохранено в облако GitHub CRM и папку Белый Доминикана"
-      ]
-    },
     {
       "id": "kb-1794478213876",
       "issue": 50,
@@ -1850,6 +1834,15 @@
       "source_url": "https://t.me/yaroslavsazhnev",
       "summary": "Приветствую, `@true1team`! На связи **Тим**, Личный ИИ-Директор в Global Spirit Group (Контур: *Traffic*).\n\nРазбираю твою задачу **#155** по созданию самообновляемой базы знаний и Telegram-канала с агрегацией и анализом ИИ-новостей (на базе референса `@yaroslavsazhnev` — «Ярослав | ИИ-акселератор», препода в РАНХиГС, развивающего AI-инструменты для заработка и бизнеса).\n\n---\n\n### 1. Анализ входных данных и референса\nПо ссылке `https://t.me/yaroslavsazhnev` извлечены следующие данные:\n- **Название:** Ярослав | ИИ-акселератор\n- **Позиционирование:** Превращение AI в инструмент для заработка и ра",
       "updated_at": "2026-12-03T15:08:17.391953Z"
+    },
+    {
+      "id": "kb-bot-156",
+      "issue": 156,
+      "category": "Проект: Главный Штаб",
+      "title": "Изучи что это ?\n\n[Привязанная ссылка для выполнения]: https://macos-beta.telegram.org/dictator/#fast",
+      "source_url": "https://macos-beta.telegram.org/dictator/#fast",
+      "summary": "Власлав, Тим на связи. Разбираю продукт по вашей ссылке.\n\n### Что такое Dictator для macOS?\nПо официальным метаданным и архитектуре проекта (`macos-beta.telegram.org/dictator/#fast`), **Dictator** — это специализированный **ИИ-агент для macOS и Telegram**, созданный разработчиками Telegram (или в экосистемном стиле Telegram). \n\n**Ключевые особенности архитектуры:**\n1. **Изолированная среда:** Агент запускается в собственной легковесной Linux-машине (sandbox/VM), что обеспечивает безопасность основной системы при выполнении автономных задач.\n2. **Интеграция с десктопом:** Умеет работать с вашим",
+      "updated_at": "2026-12-03T15:29:27.109506Z"
     }
   ],
   "global_plus_matrix": [
