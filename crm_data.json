@@ -1,23 +1,7 @@
 {
-  "updated_at": "2026-12-02T19:15:16.294871Z",
+  "updated_at": "2026-12-03T08:45:19.162557Z",
   "version": "34.1",
   "knowledge_base": [
-    {
-      "id": "kb-1794603113202",
-      "issue": 55,
-      "saved_by_login": "true1team",
-      "saved_by_name": "@true1team",
-      "category": "Проект: Входящие_Офис",
-      "title": "TIM: https://pivex.com/h?prc_id=1204&utm_source=google&utm_medium=cpc&utm_campaign=24417053234&utm_adgroupid=201559059573&utm",
-      "source_url": "https://pivex.com/h?prc_id=1204&utm_source=google&utm_medium=cpc&utm_campaign=24417053234&utm_adgroupid=201559059573&utm_ad=830190979841&utm",
-      "secondary_url": "",
-      "images": [],
-      "date": "13.11.2026",
-      "summary": "https://pivex.com/h?prc_id=1204&utm_source=google&utm_medium=cpc&utm_campaign=24417053234&utm_adgroupid=201559059573&utm_ad=830190979841&utm_type=demgen&utm_acc=3067916666&gad_source=2&gad_campaignid=24417053234&pivex_attribution_id=617592ba-d561-4eca-801e-483d299214de&pageindex=landing изучи как они рекламируют 50 долларов привратить в 25000 доларов\n• Title: Pivex Funded - Proprietary Trading Firm\n• URL Source: https://pivex.com/h?prc_id=1204&utm=\n• Final URL: https://pivex.com/h?prc_id=1204&utm=&pivex_attribution_id=da42168f-9992-41c9-83fd-9e8383b20028&pageindex=landing\n• ![Image 1: Pivex](https://pivex.com/assets/new-logo.svg)\n• Default Dark Green Dark Blue\n• ![Image 2: Pivex](https://pivex.com/assets/new-logo.svg)\n• ![Image 3](https://d3qivkc2bjz4ig.cloudfront.net/aim_pivex_info.svg)\n• ![Image 4](https://d3qivkc2bjz4ig.cloudfront.net/Trustpilot-Logo-2.svg)",
-      "action_items": [
-        "Сохранено в облако GitHub CRM и папку Входящие_Офис"
-      ]
-    },
     {
       "id": "kb-1794513728058",
       "issue": 54,
@@ -1864,6 +1848,15 @@
       "source_url": "https://www.threads.com/share/BAayhFVCDp",
       "summary": "Власлав, Тим на связи. Главный Штаб, Задача #152.\n\n### 1. Анализ ссылки и ограничения доступа\nПо предоставленным ссылкам (`https://www.threads.com/share/BAayhFVCDp` и `https://www.threads.com/share/BAag3ctXZl`) сервер Threads отдаёт техническую JSON/HTML-разметку для динамического JS-рендеринга (`ScheduledServerJS`, `RunWWW`), из-за чего извлечь прямой текст постов автоматическими парсерами в чистом виде не удалось. Платформа Threads закрыта от прямого текстового скрапинга без авторизованных сессий.\n\n### 2. Что мы можем изучить и применить вместе в Главном Штабе\nПоскольку контент из Threads те",
       "updated_at": "2026-12-02T19:15:14.779584Z"
+    },
+    {
+      "id": "kb-bot-154",
+      "issue": 154,
+      "category": "Проект: Traffic",
+      "title": "Изучи и сделай это для нас.\n\n[Привязанная ссылка для выполнения]: https://youtube.com/shorts/zBjv4LE_XwI?si=PWyTQcNwzOHaN5mD",
+      "source_url": "https://youtube.com/shorts/zBjv4LE_XwI?si=PWyTQcNwzOHaN5mD",
+      "summary": "Приветствую, `@true1team`! На связи **Тим**, Личный ИИ-Директор в Global Spirit Group (Контур: *Traffic*).\n\nРазбираю твою задачу **#154**. \n\n### 1. Что удалось извлечь по ссылке\nСогласно извлечённым метаданным YouTube Shorts (`https://youtube.com/shorts/zBjv4LE_XwI`), видео называется **«You NEED to set these Grok Bots up»** от автора **Dan Martell** (известный эксперт по масштабированию бизнеса и SaaS-предприниматель). \n\n*В соответствии с правилами безопасности, я не додумываю содержимое самого видео, но опираясь на заголовок и методологию Дэна Мартелла, разбор касательно «настройки ботов в G",
+      "updated_at": "2026-12-03T08:45:17.637825Z"
     }
   ],
   "global_plus_matrix": [
