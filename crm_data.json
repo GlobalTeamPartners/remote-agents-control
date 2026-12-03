@@ -1,23 +1,7 @@
 {
-  "updated_at": "2026-12-03T15:32:19.954392Z",
+  "updated_at": "2026-12-03T15:34:34.138987Z",
   "version": "34.1",
   "knowledge_base": [
-    {
-      "id": "kb-1794478026979",
-      "issue": 49,
-      "saved_by_login": "aliashirani",
-      "saved_by_name": "Alberta Shirani",
-      "category": "Проект: Traffic",
-      "title": "TIM: 1. Продукт & Закрытый Клуб",
-      "source_url": "",
-      "secondary_url": "",
-      "images": [],
-      "date": "12.11.2026",
-      "summary": "1. Продукт & Закрытый Клуб\nAI-Консьерж & Клуб Эстетики\nTelegram-бот с AI-ассистентом по стилю интерьера и внутренней гармонии дома. Лид-магнит за 90 сек: «Экспресс-тест гармонии дома». Доступ в закрытый клуб по подписке 1 000–3 500 ₽/мес.\nИзмени гармонизацию дома на трансформацию женщин 30-50 лет, проект должен быть связан с темой тотальной трансформации и перезагрузки женщин: опора, уверенность, позиционирование, ко",
-      "action_items": [
-        "Сохранено в облако GitHub CRM и папку Traffic"
-      ]
-    },
     {
       "id": "kb-1794435801785",
       "issue": 45,
@@ -1836,6 +1820,15 @@
       "source_url": "https://www.snowflake.com/en/lp/building-startup-ai-age/?utm_source=facebook&utm_medium=paidsocial&utm_campaign=na-ca-en-look-appscollab-rsprl90d&utm_content=fb-image-evg-eb-building-startup-ai-age-2026&utm_term=Facebook_Stories-6933703398303&fbclid=IwdGRzaAV-aotleHRuA2FlbQEwAHBkb2YFYWRpZAAAL8RiAkPjc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEfQ4cKmJ-lBKutzi3FUfJT0Luzw1gQUMfvO00Bb5JXQXDcWIAyFa3oFltnC_4_aem_A-1BqsQI93gHOd08AbLu7Q&utm_id=6535726073303",
       "summary": "Власлав, Тим на связи. Разбираю задачу #157 (Главный Штаб).\n\n### 1. Анализ ссылки и ограничения доступа\nПопытка запросить целевую страницу Snowflake (`https://www.snowflake.com/en/lp/building-startup-ai-age/...`) завершилась ошибкой **HTTP Error 403: Forbidden**. Крупные корпоративные платформы вроде Snowflake защищают свои посадочные страницы (Landing Pages) от прямых автоматических парсеров с помощью WAF (Web Application Firewall, например Cloudflare или Akamai), блокируя запросы без валидных браузерных заголовков или сгенерированных рекламных UTM-меток.\n\nОднако из самой структуры URL и конт",
       "updated_at": "2026-12-03T15:32:17.949317Z"
+    },
+    {
+      "id": "kb-bot-158",
+      "issue": 158,
+      "category": "Проект: Главный Штаб",
+      "title": "Как нам на это заработать создавая собственную систему нарнесс\n\n[Привязанная ссылка для выполнения]: https://www.threads.com/share/_qg50FM07",
+      "source_url": "https://www.threads.com/share/_qg50FM07",
+      "summary": "Власлав, Тим на связи. Разбираю задачу #158 (Главный Штаб).\n\nПо привязанной ссылке (`https://www.threads.com/share/_qg50FM07`) сервер Threads отдаёт технический JSON-обёртку без возможности вычитать текст поста напрямую из-за ограничений платформы. Однако сам термин **«система нарнесс»** (вероятно, опечатка или транслитерация от английского **Narness** / *Neural Harness* — нейронная обвязка, шлейка / оркестрация агентов) в связке с нашими мощностями (`globalai-studio`, `spirit-automation-vault`, инфраструктурой на Render) открывает мощную модель монетизации.\n\nНиже — стратегический разбор: **ка",
+      "updated_at": "2026-12-03T15:34:32.356121Z"
     }
   ],
   "global_plus_matrix": [
