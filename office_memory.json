@@ -1,7 +1,7 @@
 {
   "version": "34.3",
-  "updated_at": "2026-12-04T23:28:53.407592Z",
-  "cycle_count": 220,
+  "updated_at": "2026-12-04T23:43:34+00:00",
+  "cycle_count": 221,
   "processed_triggers": [
     "issue:47:auto:6823241610",
     "issue:48:auto:6823241003",
@@ -197,34 +197,10 @@
     "https://youtu.be/I-lJCF2HPSA?is=78ZDOQJpolH1nkL9",
     "https://habr.com/ru/articles/1114310/",
     "https://youtube.com/shorts/vspBGjmYeE0?si=nwgsPMHuZZPl6v4j",
-    "https://www.threads.com/share/_8Q0D16iF"
+    "https://www.threads.com/share/_8Q0D16iF",
+    "https://www.threads.com/share/BAag3ctXZl"
   ],
   "learned_facts": [
-    {
-      "at": "2026-11-23T17:30:51+00:00",
-      "topic": "Задача #106: CMD: AUTH_SYNC: Быстрая заявка REQ-029596 (@MShlomoN / @MShlomoN) | PROJ: Входящие_Офис",
-      "insight": "⚛️ **Antigravity 2.31 Cloud (Облачный Совет Агентов 24/7 (Hydrogen)) — структурированный разбор 24/7**\n\n**Задача:** CMD: AUTH_SYNC: Быстрая заявка REQ-029596 (@MShlomoN / @MShlomoN) | PROJ: Входящие_Офис\n\n**Прикладной план и внедрение (Argon ↔ Carbon ↔ Hydrogen):**\n1. Контекст задачи и извлечённые материалы сохранены в облачную память офиса (`office_memory.json`).\n2. Оцените применимость для ключевых воронок (B2B AI Voice AltaDesk / Traffic / COM",
-      "source": "issue #106"
-    },
-    {
-      "id": "fact-dir-v343-iss107",
-      "ts": "2026-11-23T20:33:00Z",
-      "project": "Unity Inc",
-      "issue": 107,
-      "summary": "Xiaomi 14T (2406APNFAG, Android 16, HyperOS 3.0.303.0, Dimensity 8300-Ultra arm64-v8a) -> AmneziaVPN 5.1.1.10 android11+ arm64-v8a + XRay REALITY (Fingerprint=firefox) + HyperOS no-restrictions/autostart/PrivateDNS Off + amnezia_ru_exclude.json (71 RU domains) for Beeline."
-    },
-    {
-      "at": "2026-11-23T22:48:03+00:00",
-      "topic": "Задача #107: CMD: TIM: [Тим] This is my version of my phone find a folder Unity Inc project in folder amneziavpn setup for beeline | PROJ: Г",
-      "insight": "⚛️ **Antigravity 2.31 Cloud (Облачный Совет Агентов 24/7 (Hydrogen)) — структурированный разбор 24/7**\n\n**Задача:** CMD: TIM: [Тим] This is my version of my phone find a folder Unity Inc project in folder amneziavpn setup for beeline | PROJ: Главный Штаб\n\n**Изученные источники и извлечённые факты:**\n- 🔗 **Microsoft – AI, Cloud, Productivity, Computing, Gaming & Apps** (`https://microsoft.com`)\n  > Explore Microsoft products and services and suppo",
-      "source": "issue #107"
-    },
-    {
-      "at": "2026-11-23T22:48:04+00:00",
-      "topic": "Задача #105: CMD: TIM: [Тим] The richest person in San Francisco doesn’t work at Anthropic https://www.sfchronicle.com/sf/article/greg-brock",
-      "insight": "⚛️ **Antigravity 2.31 Cloud (Облачный Совет Агентов 24/7 (Hydrogen)) — структурированный разбор 24/7**\n\n**Задача:** CMD: TIM: [Тим] The richest person in San Francisco doesn’t work at Anthropic https://www.sfchronicle.com/sf/article/greg-brockman- | PROJ: Главный Штаб\n\n**Изученные источники и извлечённые факты:**\n- 🔗 **Client Challenge** (`https://www.sfchronicle.com/sf/article/greg-brockman-`)\n  > Client Challenge A required part of this site co",
-      "source": "issue #105"
-    },
     {
       "at": "2026-11-23T22:48:06+00:00",
       "topic": "https://youtu.be/NxTsA72O5x0?is=s-V7foF6lqFoaocy изучи детально о чём они говорят в этом видео",
@@ -746,6 +722,12 @@
       "project": "Traffic",
       "issue": 162,
       "summary": "What about klingai? What you say about it\n\n[Привязанная ссылка для выполнения]: https://youtube.com/shorts/bdsml_qo05k?si=B0JFBIJgZg2v8Bk6: Приветствую, `@true1team`! На связи **Тим**, Личный ИИ-Директор в Global Spirit Group (Контур: *Traffic*, Задача #162).\n\n*Примечание по ссылке:* По переданному URL YouTube Shorts (`https://youtube.com/shorts/bdsml_qo05k`) извлечён заголовок: *«Claude Code can avoid token-limit st"
+    },
+    {
+      "at": "2026-12-04T23:43:36+00:00",
+      "topic": "Изучить и применить\n\n[Привязанная ссылка для выполнения]: https://www.threads.com/share/BAag3ctXZl",
+      "insight": "Изучено (Проект: Главный Штаб): «5 библиотек, которые избавят ваши AI-дизайны от шаблонности 🚀 Надоели одинаковые сайты, которые генерирует искусственный интеллект? Сохраняйте 5 ресурсов, котор». Ключевое: 5 библиотек, которые избавят ваши AI-дизайны от шаблонности 🚀 Надоели одинаковые сайты, которые генерирует искусственный интеллект? Сохраняйте 5...",
+      "source": "https://www.threads.com/share/BAag3ctXZl"
     }
   ],
   "projects": {
@@ -901,13 +883,6 @@
     }
   },
   "recent_events": [
-    {
-      "at": "2026-11-18T16:12:55+00:00",
-      "kind": "cloud_study",
-      "issue": null,
-      "url": "https://habr.com/ru/articles/1093840/",
-      "summary": "Изучен материал (structured-cloud-analyzer): Самохостинг 10 ТБ на ноутбуке: Garage S3 + ZFS вместо облака"
-    },
     {
       "at": "2026-11-18T22:57:18+00:00",
       "kind": "study_skip",
@@ -1460,6 +1435,13 @@
       "issue": null,
       "url": "https://www.threads.com/share/_8Q0D16iF",
       "summary": "Изучен материал (structured-cloud-analyzer): Изучи и применить эти знания нам в систему после изучения\n\n[Привязанная ссылка для выполнения]: https://www.threads.com/share/_8Q0D16iF"
+    },
+    {
+      "at": "2026-12-04T23:43:36+00:00",
+      "kind": "cloud_study",
+      "issue": null,
+      "url": "https://www.threads.com/share/BAag3ctXZl",
+      "summary": "Изучен материал (structured-cloud-analyzer): Изучить и применить\n\n[Привязанная ссылка для выполнения]: https://www.threads.com/share/BAag3ctXZl"
     }
   ],
   "failed_urls": {
