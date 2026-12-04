@@ -1,7 +1,7 @@
 {
   "version": "34.3",
-  "updated_at": "2026-12-03T15:34:11.815593Z",
-  "cycle_count": 215,
+  "updated_at": "2026-12-04T08:09:54+00:00",
+  "cycle_count": 216,
   "processed_triggers": [
     "issue:47:auto:6823241610",
     "issue:48:auto:6823241003",
@@ -76,7 +76,8 @@
     "issue:133:comment:open",
     "issue:134:comment:open",
     "issue:138:auto:7263908188",
-    "issue:139:auto:7263907656"
+    "issue:139:auto:7263907656",
+    "issue:159:comment:cloud_tg_ingest"
   ],
   "studied_urls": [
     "https://t.me/lermontovplusbot?start=aliashirani",
@@ -194,47 +195,10 @@
     "https://youtu.be/Hgd1rxrIYGM",
     "https://youtu.be/I-lJCF2HPSA",
     "https://youtu.be/I-lJCF2HPSA?is=78ZDOQJpolH1nkL9",
-    "https://habr.com/ru/articles/1114310/"
+    "https://habr.com/ru/articles/1114310/",
+    "https://www.threads.com/share/_8Q0D16iF"
   ],
   "learned_facts": [
-    {
-      "at": "2026-11-22T16:34:02+00:00",
-      "topic": "https://itscap.blog/challenge_12_it_products_in_12_months_dark_v2_google_ads?tm=tt&ap=gads&aaid",
-      "insight": "Изучено (Проект: 12 IT Продуктов (Короче Капитан)): «Челлендж по запуску 12 IT-проектов за 12 месяцев - v2 - Dark - Google Ads». Ключевое: Челлендж по запуску 12 IT-проектов за 12 месяцев - v2 - Dark - Google Ads Запускаю 12 IT-проектов за 12 месяцев. Идет второй год челленджа👇 Выручка одного из наших приложений за 4 месяца после запуска Всего запустил 20+ таких продуктов. Запуски разбираю в своем Telegram-канале 👇 Перейти и прочитать Внутри: все о том, к",
-      "source": "https://itscap.blog/challenge_12_it_products_in_12_months_dark_v2_google_ads?tm=tt&ap=gads&aaid=adahWqvvxfi0d&cid=23616818868&agid=189059065370&aid=799060508631&kid=&kw=&nw=ytis&dv"
-    },
-    {
-      "id": "fact-dir-v343-iss104",
-      "ts": "2026-11-22T21:30:07.181167Z",
-      "project": "Главный Штаб",
-      "issue": 104,
-      "summary": "https://youtube.com/shorts/HuCODFehKRg?is=8HE1MoXLlXBZ2Wro: Здравия! Тим на связи. Главный Штаб, Задача #104.\n\n*Примечание по инструменту:* Профиль NotebookLM не авторизован (требуется 1 раз выполнить `nlm login` на ПК), поэтому разбор выполнен силами моей архитектуры и Памяти Офиса Global Spirit Group.\n\nИсходя из извлечённых данных по сс"
-    },
-    {
-      "at": "2026-11-22T22:02:20+00:00",
-      "topic": "https://www.instagram.com/reel/DcbbTdxyhbs/?knvt=MWN6NjJ0eGY2ZGVnbg==",
-      "insight": "Изучено (Проект: Главный Штаб): «Instagram». Ключевое: 5,636 likes, 5,409 comments - lynette.genfarmer on August 24, 2026: \"Managing hundreds of Android devices manually doesn't scale. BoxPhone combines real Android hardware with centralized control, allowing you to operate up to 200 devices from one PC while simplifying device and network management. Comment \"Lynette\" for",
-      "source": "https://www.instagram.com/reel/DcbbTdxyhbs/?knvt=MWN6NjJ0eGY2ZGVnbg=="
-    },
-    {
-      "at": "2026-11-23T02:43:43+00:00",
-      "topic": "https://www.instagram.com/reel/DfUoq06IRm9/?fqnt=MWZwOWQ4YnFhem13NA==\n\nStudy and tell me how to make this work myself like service butter",
-      "insight": "Изучено (Проект: Главный Штаб): «Instagram». Ключевое: 895 likes, 800 comments - olliemckinlay on November 4, 2026: \"You don’t need a phone farm anymore - Comment “Butter” for the set up\".",
-      "source": "https://www.instagram.com/reel/DfUoq06IRm9/?fqnt=MWZwOWQ4YnFhem13NA=="
-    },
-    {
-      "at": "2026-11-23T11:18:50+00:00",
-      "topic": "https://youtube.com/shorts/ioyg0pYqzlI?is=elCwNlqmjoy_R3BH what is he talking about learn and t",
-      "insight": "Изучено (Проект: Позновалка): «Get Rich with these 5 AI business ideas - YouTube». Ключевое: YouTube видео/Short: «Get Rich with these 5 AI business ideas» · Канал: Dan Martell (https://www.youtube.com/@danmartell) | Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
-      "source": "https://youtube.com/shorts/ioyg0pYqzlI?is=elCwNlqmjoy_R3BH"
-    },
-    {
-      "id": "fact-dir-v343-iss105",
-      "ts": "2026-11-23T15:03:49.540909Z",
-      "project": "Главный Штаб",
-      "issue": 105,
-      "summary": "The richest person in San Francisco doesn’t work at Anthropic https://www.sfchronicle.com/sf/article/greg-brockman-openai-net-worth-22541824.php: **Понятая цель:** The richest person in San Francisco doesn’t work at Anthropic https://www.sfchronicle.com/sf/article/greg-brockman-openai-net-worth-22541824.php\n\n### Извлечённые данные по ссылкам:\n\n• `https://www.sfchronicle.com/sf/article/greg-brockman-openai-net-worth-2254182"
-    },
     {
       "at": "2026-11-23T17:30:51+00:00",
       "topic": "Задача #106: CMD: AUTH_SYNC: Быстрая заявка REQ-029596 (@MShlomoN / @MShlomoN) | PROJ: Входящие_Офис",
@@ -748,6 +712,18 @@
       "project": "Главный Штаб",
       "issue": 158,
       "summary": "Как нам на это заработать создавая собственную систему нарнесс\n\n[Привязанная ссылка для выполнения]: https://www.threads.com/share/_qg50FM07: Власлав, Тим на связи. Разбираю задачу #158 (Главный Штаб).\n\nПо привязанной ссылке (`https://www.threads.com/share/_qg50FM07`) сервер Threads отдаёт технический JSON-обёртку без возможности вычитать текст поста напрямую из-за ограничений платформы. Однако сам термин **«система на"
+    },
+    {
+      "at": "2026-12-04T08:10:00+00:00",
+      "topic": "Задача #159: CMD: TIM: [Тим] https://youtube.com/shorts/vspBGjmYeE0?si=nwgsPMHuZZPl6v4j | PROJ: Личный Офис: @true1team",
+      "insight": "⚛️ **Antigravity 2.31 Cloud (Облачный Совет Агентов 24/7 (Hydrogen)) — структурированный разбор 24/7**\n\n**Задача:** CMD: TIM: [Тим] https://youtube.com/shorts/vspBGjmYeE0?si=nwgsPMHuZZPl6v4j | PROJ: Личный Офис: @true1team\n\n**Изученные источники и извлечённые факты:**\n- ⚠️ Не удалось открыть `https://youtube.com/shorts/vspBGjmYeE0?si=nwgsPMHuZZPl6v4j` (corrupt_or_truncated_gzip)\n\n**Прикладной план и внедрение (Argon ↔ Carbon ↔ Hydrogen):**\n1. Кон",
+      "source": "issue #159"
+    },
+    {
+      "at": "2026-12-04T08:10:02+00:00",
+      "topic": "Изучи и применить эти знания нам в систему после изучения\n\n[Привязанная ссылка для выполнения]: https://www.threads.com/share/_8Q0D16iF",
+      "insight": "Изучено (Проект: Главный Штаб): «Люди тратят десятки тысяч на курсы по ИИ. Вот тот же путь бесплатно: 1. Python docs.python.org/3/tutorial/ 2. Машинное обучение developers.google.com/machine-le». Ключевое: Люди тратят десятки тысяч на курсы по ИИ. Вот тот же путь бесплатно: 1. Python docs.python.org/3/tutorial/ 2. Машинное обучение...",
+      "source": "https://www.threads.com/share/_8Q0D16iF"
     }
   ],
   "projects": {
@@ -903,20 +879,6 @@
     }
   },
   "recent_events": [
-    {
-      "at": "2026-11-18T06:56:35+00:00",
-      "kind": "cloud_study",
-      "issue": null,
-      "url": "https://www.similarweb.com/ru/",
-      "summary": "Изучен материал (structured-cloud-analyzer): Similarweb + Система бесплатного трафика (Unity Spirit & Global Plus)"
-    },
-    {
-      "at": "2026-11-18T16:12:52+00:00",
-      "kind": "study_skip",
-      "issue": null,
-      "url": "https://tbank-online.com/baf/6eNKZud3qzd.",
-      "summary": "URL недоступен: https://tbank-online.com/baf/6eNKZud3qzd. (HTTP Error 404: Not Found)"
-    },
     {
       "at": "2026-11-18T16:12:55+00:00",
       "kind": "cloud_study",
@@ -1462,6 +1424,20 @@
       "issue": null,
       "url": "https://habr.com/ru/articles/1114310/",
       "summary": "Изучен материал (structured-cloud-analyzer): Я считаю, что для эффективной работы нужно в первую очередь правильно выстроить рабочую среду и отработать каждый рабочий процесс. А уже пос"
+    },
+    {
+      "at": "2026-12-04T08:10:00+00:00",
+      "kind": "cloud_task_executed",
+      "issue": 159,
+      "url": null,
+      "summary": "#159 (Облачный Совет Агентов 24/7 (Hydrogen) / structured-cloud-analyzer): CMD: TIM: [Тим] https://youtube.com/shorts/vspBGjmYeE0?si=nwgsPMHuZZPl6v4j | PROJ: Личный Офис: @true1team"
+    },
+    {
+      "at": "2026-12-04T08:10:02+00:00",
+      "kind": "cloud_study",
+      "issue": null,
+      "url": "https://www.threads.com/share/_8Q0D16iF",
+      "summary": "Изучен материал (structured-cloud-analyzer): Изучи и применить эти знания нам в систему после изучения\n\n[Привязанная ссылка для выполнения]: https://www.threads.com/share/_8Q0D16iF"
     }
   ],
   "failed_urls": {
@@ -1534,6 +1510,11 @@
       "retries": 3,
       "last_error": "<urlopen error [Errno -2] Name or service not known>",
       "last_try": "2026-11-27T22:41:20+00:00"
+    },
+    "https://youtube.com/shorts/vspBGjmYeE0?si=nwgsPMHuZZPl6v4j": {
+      "retries": 1,
+      "last_error": "corrupt_or_truncated_gzip",
+      "last_try": "2026-12-04T08:09:59+00:00"
     }
   }
 }
