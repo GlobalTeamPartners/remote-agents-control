@@ -1,23 +1,7 @@
 {
-  "updated_at": "2026-12-04T08:10:15+00:00",
+  "updated_at": "2026-12-04T19:23:17.422784Z",
   "version": "34.1",
   "knowledge_base": [
-    {
-      "id": "kb-1794435754038",
-      "issue": 44,
-      "saved_by_login": "true1team",
-      "saved_by_name": "@true1team",
-      "category": "Проект: True 1 Team",
-      "title": "TIM: https://www.optimizely.com/campaigns/who-is-mark-eting?utm_source=google&utm_medium=cpc&utm_campaign=global_all_demgen_m",
-      "source_url": "https://www.optimizely.com/campaigns/who-is-mark-eting?utm_source=google&utm_medium=cpc&utm_campaign=global_all_demgen_mark-eting_na_na_conv",
-      "secondary_url": "",
-      "images": [],
-      "date": "12.11.2026",
-      "summary": "https://www.optimizely.com/campaigns/who-is-mark-eting?utm_source=google&utm_medium=cpc&utm_campaign=global_all_demgen_mark-eting_na_na_conv&utm_content=mark-eting&utm_term=&gad_source=2&gad_campaignid=23951194982\n• Title: https://match.adsrvr.org/track/cmf/google\n• URL Source: https://www.optimizely.com/campaigns/who-is-mark-eting\n• Final URL: https://match.adsrvr.org/track/cmf/google?g_uuid=&gdpr=0&gdpr_consent=&ttd_tdid=ea100831-2fe3-4ac5-b124-2f147c0893f6&google_gid=CAESEItHKYAFF3KdiydoXyZFFJI&google_cver=1\n• A 1x1 image, likely be a tacker probe",
-      "action_items": [
-        "Сохранено в облако GitHub CRM и папку True 1 Team"
-      ]
-    },
     {
       "id": "kb-1793951172866",
       "issue": 40,
@@ -1818,6 +1802,15 @@
       "source_url": "https://youtube.com/shorts/vspBGjmYeE0?si=nwgsPMHuZZPl6v4j",
       "summary": "⚛️ **Antigravity 2.31 Cloud (Облачный Совет Агентов 24/7 (Hydrogen)) — структурированный разбор 24/7**\n\n**Задача:** CMD: TIM: [Тим] https://youtube.com/shorts/vspBGjmYeE0?si=nwgsPMHuZZPl6v4j | PROJ: Личный Офис: @true1team\n\n**Изученные источники и извлечённые факты:**\n- 🔗 **Building a business with ",
       "updated_at": "2026-12-04T08:10:15+00:00"
+    },
+    {
+      "id": "kb-bot-160",
+      "issue": 160,
+      "category": "Проект: Traffic",
+      "title": "Разбери как это работает и создай контент план из нового топового тренда который мы можем монитизировать с помощью Higgsfield детальный план",
+      "source_url": "https://youtube.com/shorts/dzG2Zst1wXE?si=ftn-OjctJ19YGSNm",
+      "summary": "Приветствую, `@true1team`! На связи **Тим**, Личный ИИ-Директор в Global Spirit Group (Контур: *Traffic*).\n\nРазбираю твой запрос по анализу ролика и построению монетизируемого контент-плана на базе **Higgsfield AI** и модели **Seedance 2.5**.\n\n---\n\n### 1. Анализ ссылки и разбор технологии (Как это работает)\n\n**Извлечённые данные ссылки:**\n* **Ссылка:** `https://youtube.com/shorts/dzG2Zst1wXE`\n* **Название:** *Up to 100% Cashback on",
+      "updated_at": "2026-12-04T19:23:15.905185Z"
     }
   ],
   "global_plus_matrix": [
