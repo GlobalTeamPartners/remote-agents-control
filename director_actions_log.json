@@ -2,6 +2,19 @@
   "version": "29.0",
   "actions": [
     {
+      "id": "dirlog-1796426935901",
+      "ts": "2026-12-04T23:28:55.901733+00:00",
+      "time_local": "16:28:55",
+      "user_login": "true1team",
+      "full_name": "@true1team",
+      "bot_username": "@unitybusinessbot",
+      "director_name": "Тим",
+      "action_type": "nlu_follow_up_step",
+      "project": "Traffic",
+      "summary": "Исполнен запрос (#162): Сделай себе такую систему для нас что ты так обучался в Антигравити самообучался на своих моделях — контекст: What about klingai? What you say about it\n\n[Привязанная ссылка для вып",
+      "source": "telegram_bot"
+    },
+    {
       "id": "dirlog-1796416039200",
       "ts": "2026-12-04T20:27:19.200137+00:00",
       "time_local": "13:27:19",
@@ -1937,20 +1950,7 @@
       "project": "Главный Штаб",
       "summary": "Исполнен запрос (#87): Implement this harness to our use — контекст: https://youtube.com/shorts/PXpujJZ_MWA?is=1S1py850MRT8Dlrm (https://youtube.com/shorts/PXpujJZ_MWA?is=1S1py850MRT8Dlrm)",
       "source": "telegram_bot"
-    },
-    {
-      "id": "dirlog-1795128607978",
-      "ts": "2026-11-19T22:50:07.978274+00:00",
-      "time_local": "15:50:07",
-      "user_login": "unityspiritpartners",
-      "full_name": "Власлав (Главный Штаб)",
-      "bot_username": "Личный бот",
-      "director_name": "Тим",
-      "action_type": "nlu_notebooklm_research",
-      "project": "Главный Штаб",
-      "summary": "Исполнен запрос (#87): https://youtube.com/shorts/PXpujJZ_MWA?is=1S1py850MRT8Dlrm",
-      "source": "telegram_bot"
     }
   ],
-  "updated_at": "2026-12-04T20:27:19.200137+00:00"
+  "updated_at": "2026-12-04T23:28:55.901733+00:00"
 }
