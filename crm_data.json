@@ -1,27 +1,7 @@
 {
-  "updated_at": "2026-12-03T15:34:34.138987Z",
+  "updated_at": "2026-12-04T08:10:04+00:00",
   "version": "34.1",
   "knowledge_base": [
-    {
-      "id": "kb-1794435801785",
-      "issue": 45,
-      "saved_by_login": "true1team",
-      "saved_by_name": "@true1team",
-      "category": "Проект: True 1 Team",
-      "title": "Изучить фото (3 шт.) для True 1 Team",
-      "source_url": "https://raw.githubusercontent.com/GlobalTeamPartners/remote-agents-control/data/uploads/true_1_team/1794435793338_1.jpg",
-      "secondary_url": "",
-      "images": [
-        "https://raw.githubusercontent.com/GlobalTeamPartners/remote-agents-control/data/uploads/true_1_team/1794435793338_1.jpg",
-        "https://raw.githubusercontent.com/GlobalTeamPartners/remote-agents-control/data/uploads/true_1_team/1794435793338_2.jpg",
-        "https://raw.githubusercontent.com/GlobalTeamPartners/remote-agents-control/data/uploads/true_1_team/1794435793338_3.jpg"
-      ],
-      "date": "12.11.2026",
-      "summary": "Сохранено в автономном облачном режиме (доступно 24/7 в Базе Знаний и папке проекта).",
-      "action_items": [
-        "Сохранено фото (3 шт.) + текст изучения в папку True 1 Team"
-      ]
-    },
     {
       "id": "kb-1794435754038",
       "issue": 44,
@@ -1829,6 +1809,15 @@
       "source_url": "https://www.threads.com/share/_qg50FM07",
       "summary": "Власлав, Тим на связи. Разбираю задачу #158 (Главный Штаб).\n\nПо привязанной ссылке (`https://www.threads.com/share/_qg50FM07`) сервер Threads отдаёт технический JSON-обёртку без возможности вычитать текст поста напрямую из-за ограничений платформы. Однако сам термин **«система нарнесс»** (вероятно, опечатка или транслитерация от английского **Narness** / *Neural Harness* — нейронная обвязка, шлейка / оркестрация агентов) в связке с нашими мощностями (`globalai-studio`, `spirit-automation-vault`, инфраструктурой на Render) открывает мощную модель монетизации.\n\nНиже — стратегический разбор: **ка",
       "updated_at": "2026-12-03T15:34:32.356121Z"
+    },
+    {
+      "id": "kb-bot-159",
+      "issue": 159,
+      "category": "Проект: Главный Штаб (Облако 24/7)",
+      "title": "CMD: TIM: [Тим] https://youtube.com/shorts/vspBGjmYeE0?si=nwgsPMHuZZPl6v4j | PROJ: Личный Офис: @true1team",
+      "source_url": "https://youtube.com/shorts/vspBGjmYeE0?si=nwgsPMHuZZPl6v4j",
+      "summary": "⚛️ **Antigravity 2.31 Cloud (Облачный Совет Агентов 24/7 (Hydrogen)) — структурированный разбор 24/7**\n\n**Задача:** CMD: TIM: [Тим] https://youtube.com/shorts/vspBGjmYeE0?si=nwgsPMHuZZPl6v4j | PROJ: Личный Офис: @true1team\n\n**Изученные источники и извлечённые факты:**\n- ⚠️ Не удалось открыть `https:",
+      "updated_at": "2026-12-04T08:10:04+00:00"
     }
   ],
   "global_plus_matrix": [
