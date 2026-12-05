@@ -2,6 +2,19 @@
   "version": "29.0",
   "actions": [
     {
+      "id": "dirlog-1796505022416",
+      "ts": "2026-12-05T21:10:22.416049+00:00",
+      "time_local": "14:10:22",
+      "user_login": "true1team",
+      "full_name": "@true1team",
+      "bot_username": "@unitybusinessbot",
+      "director_name": "Тим",
+      "action_type": "nlu_follow_up_step",
+      "project": "Traffic",
+      "summary": "Исполнен запрос (#165): Как это работает как они это делаю проанализируй разберись и скажи мне — контекст: http://t.me/border_rubot?startapp=c_poizon_do_dveri я хочу чтоб ты сделал нам такой магазин изучи",
+      "source": "telegram_bot"
+    },
+    {
       "id": "dirlog-1796505009943",
       "ts": "2026-12-05T21:10:09.943524+00:00",
       "time_local": "14:10:09",
@@ -1937,20 +1950,7 @@
       "project": "Главный Штаб",
       "summary": "Исполнен запрос (#108): https://www.facebook.com/share/p/1ChJaWNsh1/",
       "source": "telegram_bot"
-    },
-    {
-      "id": "dirlog-1795470072962",
-      "ts": "2026-11-23T21:41:12.962Z",
-      "time_local": "13:41:12",
-      "user_login": "mshlomon",
-      "full_name": "@MShlomoN (BMWecker)",
-      "bot_username": "Личный бот",
-      "director_name": "Аршак",
-      "action_type": "config",
-      "project": "Главный Штаб",
-      "summary": "Обновлён Личный Директор «Аршак» (без токена)",
-      "source": "virtual_office"
     }
   ],
-  "updated_at": "2026-12-05T21:10:09.943524+00:00"
+  "updated_at": "2026-12-05T21:10:22.416049+00:00"
 }
