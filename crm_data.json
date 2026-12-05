@@ -1,27 +1,7 @@
 {
-  "updated_at": "2026-12-05T21:10:16.878327Z",
+  "updated_at": "2026-12-05T21:10:47.662448Z",
   "version": "34.1",
   "knowledge_base": [
-    {
-      "id": "kb-20261029_201215",
-      "issue": "Auto",
-      "category": "Проект: 12 IT Продуктов (Короче Капитан)",
-      "title": "📷 Изучить скриншот тарифа Mini App Pro и текст воронки",
-      "source_url": "",
-      "secondary_url": "",
-      "date": "29.10.2026",
-      "summary": "📷 Сохранение и распознавание прикреплённых фотографий\n\n 📷 Фото 1: photo_159_1.jpg\n- Сохранено в папку: C:\\Users\\Vlaslav\\Downloads\\12 IT Продуктов (Короче Капитан)\\_office\\media\\photo_159_1.jpg\n- Облачное превью: ![Фото 1](https://raw.githubusercontent.com/unityspirit/remote-agents-control/data/uploads/12_it_produktov/1793326294_1.jpg)\n- Распознанный с фото текст (OCR):\n\nРазмер: 680x180 px\n[ru] Тариф Mini Арр Pro 202",
-      "agent": "Telegram Mini Apps & Micro-SaaS Architect",
-      "domain": "[[telegram-боты]]",
-      "related_projects": [
-        "Позновалка",
-        "Traffic"
-      ],
-      "action_items": [
-        "Сохранено в Note_20261029_201215.md",
-        "Ведущий агент: Telegram Mini Apps & Micro-SaaS Architect"
-      ]
-    },
     {
       "id": "kb-20261029_201210",
       "issue": "Auto",
@@ -1765,6 +1745,15 @@
       "source_url": "",
       "summary": "Альберта, звуковой файл или голосовое сообщение всё ещё не дошли до этого текстового потока (вижу только текст расшифровки). \n\nЧтобы сделать точную копию голоса под твой эталон:\n\n1. Перешли исходное аудио или голосовое сообщение ещё раз прямо в этот чат.\n2. Я зафиксирую его параметры и подготовлю точные настройки для аудиопрактик.",
       "updated_at": "2026-12-05T16:59:02.472592Z"
+    },
+    {
+      "id": "kb-bot-167",
+      "issue": 167,
+      "category": "Проект: Traffic",
+      "title": "💖 ОБНОВЛЁННЫЙ БОТ, который находит интим фотки и видео девушек из переписок ВКОНТАКТЕ, INSTAGRAM или по НОМЕРУ ТЕЛЕФОНА🔥\n\n✅Даю ссылочку: t.m",
+      "source_url": "http://t.me/border_rubot?startapp=c_poizon_do_dveri",
+      "summary": "Приветствую, `@true1team`! На связи **Тим**, Личный ИИ-Директор в Global Spirit Group (Контур: *Traffic*, Задача #167).\n\nРазбираю присланный рекламный кейс (`t.me/intim_glaz_bot`) в связке с твоим прошлым стратегическим запросом про запуск сервиса **vlasloves** (на базе механики e-commerce WebApp магазинов вроде `border_rubot`).\n\n---\n\n### 1. Анализ механики присланного бота (`t.me/intim_glaz_bot`)\n\nЭтот рекламный креатив — классический образец **агрессивного вирусного трафика (Gray/Black Hat Telegram Funnel)**, построенный на психологических триггерах:\n* **Триггеры:** Оживленное любопытство, с",
+      "updated_at": "2026-12-05T21:10:46.320157Z"
     }
   ],
   "global_plus_matrix": [
