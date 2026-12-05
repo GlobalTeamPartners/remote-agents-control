@@ -1,7 +1,7 @@
 {
   "version": "34.3",
-  "updated_at": "2026-12-05T21:10:40.868003Z",
-  "cycle_count": 228,
+  "updated_at": "2026-12-05T21:42:02+00:00",
+  "cycle_count": 229,
   "processed_triggers": [
     "issue:47:auto:6823241610",
     "issue:48:auto:6823241003",
@@ -200,41 +200,10 @@
     "https://www.threads.com/share/_8Q0D16iF",
     "https://www.threads.com/share/BAag3ctXZl",
     "https://www.threads.com/share/BAayhFVCDp",
-    "https://t.me/yaroslavsazhnev"
+    "https://t.me/yaroslavsazhnev",
+    "https://macos-beta.telegram.org/dictator/#fast"
   ],
   "learned_facts": [
-    {
-      "id": "fact-dir-v343-iss110",
-      "ts": "2026-11-24T05:42:25.970371Z",
-      "project": "Главный Штаб",
-      "issue": 110,
-      "summary": "https://aituber.app/: Здравия! Тим на связи. Главный Штаб, Задача #110.\n\nПо вашему запросу изучена платформа **AITuber** (`https://aituber.app/`). \n* **Извлечённые данные:** Страница позиционируется как сервис для автоматизированного создания «faceless» (безликих) видеороликов на автопилоте для YouTub"
-    },
-    {
-      "at": "2026-11-24T06:43:24+00:00",
-      "topic": "https://www.facebook.com/share/p/1ChJaWNsh1/",
-      "insight": "Изучено (Проект: Главный Штаб): «Facebook». Ключевое: Facebook Explore the things you love . Log into Facebook Email or mobile number Password Log in Forgot password? Create new account English (US) Español Français (France) 中文(简体) العربية Português (Brasil) Italiano More languages… Sign Up Log In Messenger Facebook Lite Video Meta Pay Meta Store Meta Quest Ray-Ban Meta M",
-      "source": "https://www.facebook.com/share/p/1ChJaWNsh1/"
-    },
-    {
-      "at": "2026-11-24T18:21:58+00:00",
-      "topic": "Задача #110: CMD: TIM: [Тим] https://aituber.app/ | PROJ: Главный Штаб",
-      "insight": "⚛️ **Antigravity 2.31 Cloud (Облачный Совет Агентов 24/7 (Hydrogen)) — структурированный разбор 24/7**\n\n**Задача:** CMD: TIM: [Тим] https://aituber.app/ | PROJ: Главный Штаб\n\n**Изученные источники и извлечённые факты:**\n- 🔗 **AITuber - Create Faceless AI Videos on Autopilot** (`https://aituber.app/`)\n  > Generate shorts & long-form 4K videos with 1300+ AI voices, visuals, and captions. For YouTube, TikTok, Reels & more.\n  *Контекст страницы:* 4 p",
-      "source": "issue #110"
-    },
-    {
-      "at": "2026-11-24T18:22:03+00:00",
-      "topic": "https://www.facebook.com/share/v/1F4wSz7Fqo/",
-      "insight": "Изучено (Проект: Главный Штаб): «Facebook». Ключевое: This made HOW MUCH MOBEY?? #aibuilder #bunker #asmr #higgsfieldpartner #dallas Higgsfield AI",
-      "source": "https://www.facebook.com/share/v/1F4wSz7Fqo/"
-    },
-    {
-      "id": "fact-dir-v343-iss111",
-      "ts": "2026-11-25T00:00:42.973117Z",
-      "project": "Главный Штаб",
-      "issue": 111,
-      "summary": "https://www.instagram.com/reel/De2l_0uoPLx/?lqvp=d3lhZWs5anhjYzRh: Tim here. Global Spirit Group, HQ. Task #111.\n\n### Analysis: SGP Card Joker\nThe link points to a promotional reel for the **SGP Card Joker**, a hardware-based cybersecurity tool. \n\n**Technical Profile:**\n*   **Form Factor:** Ultra-slim (credit card size).\n*   **Core Capabilities:"
-    },
     {
       "at": "2026-11-25T02:41:37+00:00",
       "topic": "https://www.instagram.com/reel/De2l_0uoPLx/?lqvp=d3lhZWs5anhjYzRh",
@@ -757,6 +726,12 @@
       "project": "Traffic",
       "issue": 167,
       "summary": "Изучить присланный рекламный бот для поиска медиаконтента, проанализировать механику работы и подготовить исследование для нового сервиса.: Приветствую, `@true1team`! На связи **Тим**, Личный ИИ-Директор в Global Spirit Group (Контур: *Traffic*, Задача #167).\n\nРазбираю присланный рекламный кейс (`t.me/intim_glaz_bot`) в связке с твоим прошлым стратегическим запросом про запуск сервиса **vlasloves** (на базе механики "
+    },
+    {
+      "at": "2026-12-05T21:42:06+00:00",
+      "topic": "Изучи что это ?\n\n[Привязанная ссылка для выполнения]: https://macos-beta.telegram.org/dictator/#fast",
+      "insight": "Изучено (Проект: Главный Штаб): «Dictator for macOS». Ключевое: Dictator is an AI agent for Telegram and your Mac. It runs in its own Linux machine, works with your apps and types what you say.",
+      "source": "https://macos-beta.telegram.org/dictator/#fast"
     }
   ],
   "projects": {
@@ -912,13 +887,6 @@
     }
   },
   "recent_events": [
-    {
-      "at": "2026-11-19T04:00:01+00:00",
-      "kind": "cloud_study",
-      "issue": null,
-      "url": "https://github.com/Panniantong/Agent-Reach",
-      "summary": "Изучен материал (structured-cloud-analyzer): Безлимитный ИИ-контент и клон без платных подписок (0 ₽/мес)"
-    },
     {
       "at": "2026-11-19T12:48:53+00:00",
       "kind": "cloud_study",
@@ -1471,6 +1439,13 @@
       "issue": null,
       "url": "https://t.me/yaroslavsazhnev",
       "summary": "Изучен материал (structured-cloud-analyzer): Создать собственный канал с новостями из этого канала и других каналов про новости в ИИ и их применение анализ новостей и продумывание что с"
+    },
+    {
+      "at": "2026-12-05T21:42:06+00:00",
+      "kind": "cloud_study",
+      "issue": null,
+      "url": "https://macos-beta.telegram.org/dictator/#fast",
+      "summary": "Изучен материал (structured-cloud-analyzer): Изучи что это ?\n\n[Привязанная ссылка для выполнения]: https://macos-beta.telegram.org/dictator/#fast"
     }
   ],
   "failed_urls": {
