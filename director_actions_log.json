@@ -2,6 +2,19 @@
   "version": "29.0",
   "actions": [
     {
+      "id": "dirlog-1796484368767",
+      "ts": "2026-12-05T15:26:08.767793+00:00",
+      "time_local": "08:26:08",
+      "user_login": "true1team",
+      "full_name": "@true1team",
+      "bot_username": "@unitybusinessbot",
+      "director_name": "Тим",
+      "action_type": "nlu_notebooklm_research",
+      "project": "Traffic",
+      "summary": "Исполнен запрос (#165): http://t.me/border_rubot?startapp=c_poizon_do_dveri я хочу чтоб ты сделал нам такой магазин изучи проработай и сделай для нас такой сервис который мы назовем vlasloves",
+      "source": "telegram_bot"
+    },
+    {
       "id": "dirlog-1796484332009",
       "ts": "2026-12-05T15:25:32.009205+00:00",
       "time_local": "08:25:32",
@@ -1937,20 +1950,7 @@
       "project": "Главный Штаб",
       "summary": "Исполнен запрос (#103): https://www.instagram.com/reel/DcbbTdxyhbs/?knvt=MWN6NjJ0eGY2ZGVnbg==",
       "source": "telegram_bot"
-    },
-    {
-      "id": "dirlog-1795292952722",
-      "ts": "2026-11-21T20:29:12.722096+00:00",
-      "time_local": "13:29:12",
-      "user_login": "unityspiritpartners",
-      "full_name": "Власлав (Главный Штаб)",
-      "bot_username": "Личный бот",
-      "director_name": "Тим",
-      "action_type": "nlu_follow_up_step",
-      "project": "Главный Штаб",
-      "summary": "Исполнен запрос (#87): Выполни конкретный Шаг #1 и дай готовый результат по запросу: Что для него сегодня было сделано? https://youtube.com/shorts/PXpujJZ_MWA?is=1S1py850MRT8Dlrm",
-      "source": "telegram_bot"
     }
   ],
-  "updated_at": "2026-12-05T15:25:32.009205+00:00"
+  "updated_at": "2026-12-05T15:26:08.767793+00:00"
 }
