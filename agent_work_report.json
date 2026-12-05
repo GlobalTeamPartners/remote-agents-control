@@ -1,22 +1,5 @@
 [
   {
-    "at": "2026-11-18T16:13:00+00:00",
-    "source": "github_actions_cloud_24_7",
-    "version": "34.3",
-    "model_engine": "structured-cloud-analyzer (добавьте GEMINI_API_KEY в GitHub Secrets)",
-    "active_tier": "hydrogen",
-    "cycle": 82,
-    "tasks": [],
-    "study": {
-      "title": "Самохостинг 10 ТБ на ноутбуке: Garage S3 + ZFS вместо облака",
-      "url": "https://habr.com/ru/articles/1093840/",
-      "model": "structured-cloud-analyzer",
-      "tier": "hydrogen",
-      "transport": "fallback",
-      "summary": "Изучено (Инфраструктура & Сервер): «Самохостинг 10 ТБ на ноутбуке, свой сервер вместо облака, личные сайты и сисопки / Хабр». Ключевое: Домашний сервер — обычное дело в наше время. Кажется, таким никого не удивишь. Но некоторые экстремальные примеры всё-таки поражают. Вот недавно товарищ рассказал , как организовал у с"
-    }
-  },
-  {
     "at": "2026-11-18T22:57:23+00:00",
     "source": "github_actions_cloud_24_7",
     "version": "34.3",
@@ -1322,6 +1305,23 @@
       "tier": "hydrogen",
       "transport": "fallback",
       "summary": "Изучено (Проект: Traffic): «Telegram: View @yaroslavsazhnev». Ключевое: Telegram: View @yaroslavsazhnev Download Ярослав | ИИ-акселератор 6 884 subscribers Обучаю нейросетям в AI-ACCELERATOR Превращаю AI в инструмент для заработка и развития своего бизнеса. 🎓 Препод нейросетей в РАНХиГС Показываю, как через AI развить:"
+    }
+  },
+  {
+    "at": "2026-12-05T21:42:12+00:00",
+    "source": "github_actions_cloud_24_7",
+    "version": "34.3",
+    "model_engine": "structured-cloud-analyzer (добавьте GEMINI_API_KEY в GitHub Secrets)",
+    "active_tier": "hydrogen",
+    "cycle": 229,
+    "tasks": [],
+    "study": {
+      "title": "Изучи что это ?\n\n[Привязанная ссылка для выполнения]: https://macos-beta.telegram.org/dictator/#fast",
+      "url": "https://macos-beta.telegram.org/dictator/#fast",
+      "model": "structured-cloud-analyzer",
+      "tier": "hydrogen",
+      "transport": "fallback",
+      "summary": "Изучено (Проект: Главный Штаб): «Dictator for macOS». Ключевое: Dictator is an AI agent for Telegram and your Mac. It runs in its own Linux machine, works with your apps and types what you say."
     }
   }
 ]
