@@ -1,34 +1,5 @@
 [
   {
-    "at": "2026-11-18T06:56:40+00:00",
-    "source": "github_actions_cloud_24_7",
-    "version": "34.3",
-    "model_engine": "structured-cloud-analyzer (добавьте GEMINI_API_KEY в GitHub Secrets)",
-    "active_tier": "carbon",
-    "cycle": 78,
-    "tasks": [
-      {
-        "issue": 79,
-        "title": "CMD: TIM: [Тим] https://www.outsource.gov.uz/en?fbclid=IwVERTSAVpyANleHRuA2FlbQIxMABwZG9mBXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH30T3Y | PROJ: Главный Штаб",
-        "project": "Главный Штаб",
-        "actor_login": "unityspiritpartners",
-        "persona": "Облачный Совет Агентов 24/7 (Hydrogen)",
-        "model": "structured-cloud-analyzer",
-        "tier": "carbon",
-        "transport": "fallback",
-        "preview": "⚛️ **Antigravity 2.31 Cloud (Облачный Совет Агентов 24/7 (Hydrogen)) — структурированный разбор 24/7**\n\n**Задача:** CMD: TIM: [Тим] https://www.outsource.gov.uz/en?fbclid=IwVERTSAVpyANleHRuA2FlbQIxMABwZG9mBXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH30T3Y | PROJ: Главный Штаб\n\n**Изученные источники и извлеч"
-      }
-    ],
-    "study": {
-      "title": "Similarweb + Система бесплатного трафика (Unity Spirit & Global Plus)",
-      "url": "https://www.similarweb.com/ru/",
-      "model": "structured-cloud-analyzer",
-      "tier": "hydrogen",
-      "transport": "fallback",
-      "summary": "Изучено (Маркетинг & Трафик): «Similarweb: Решения по анализу цифровых данных на основе искусственного интеллекта». Ключевое: Similarweb - это компания, предоставляющая цифровые данные на основе искусственного интеллекта, которая в режиме реального времени проводит анализ рынка, конкурентной среды и потребительских тен"
-    }
-  },
-  {
     "at": "2026-11-18T16:13:00+00:00",
     "source": "github_actions_cloud_24_7",
     "version": "34.3",
@@ -1334,6 +1305,23 @@
       "tier": "hydrogen",
       "transport": "fallback",
       "summary": "Изучено (Проект: Главный Штаб): «Я занимаюсь созданием AI контента и обучением, но честно, вам не нужно платить за курс по ИИ, чтобы начать. Бесплатное обучение от крупнейших компаний в сфере И». Ключевое: Я занимаюсь созданием AI контента и обучением, но честно, вам не нужно платить за курс по ИИ, чтобы начать. Беспла"
+    }
+  },
+  {
+    "at": "2026-12-05T13:51:10+00:00",
+    "source": "github_actions_cloud_24_7",
+    "version": "34.3",
+    "model_engine": "structured-cloud-analyzer (добавьте GEMINI_API_KEY в GitHub Secrets)",
+    "active_tier": "hydrogen",
+    "cycle": 224,
+    "tasks": [],
+    "study": {
+      "title": "Создать собственный канал с новостями из этого канала и других каналов про новости в ИИ и их применение анализ новостей и продумывание что с",
+      "url": "https://t.me/yaroslavsazhnev",
+      "model": "structured-cloud-analyzer",
+      "tier": "hydrogen",
+      "transport": "fallback",
+      "summary": "Изучено (Проект: Traffic): «Telegram: View @yaroslavsazhnev». Ключевое: Telegram: View @yaroslavsazhnev Download Ярослав | ИИ-акселератор 6 884 subscribers Обучаю нейросетям в AI-ACCELERATOR Превращаю AI в инструмент для заработка и развития своего бизнеса. 🎓 Препод нейросетей в РАНХиГС Показываю, как через AI развить:"
     }
   }
 ]
