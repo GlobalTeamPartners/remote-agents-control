@@ -1,7 +1,7 @@
 {
   "version": "34.3",
-  "updated_at": "2026-12-04T23:56:32.464640Z",
-  "cycle_count": 222,
+  "updated_at": "2026-12-05T04:44:57+00:00",
+  "cycle_count": 223,
   "processed_triggers": [
     "issue:47:auto:6823241610",
     "issue:48:auto:6823241003",
@@ -198,22 +198,10 @@
     "https://habr.com/ru/articles/1114310/",
     "https://youtube.com/shorts/vspBGjmYeE0?si=nwgsPMHuZZPl6v4j",
     "https://www.threads.com/share/_8Q0D16iF",
-    "https://www.threads.com/share/BAag3ctXZl"
+    "https://www.threads.com/share/BAag3ctXZl",
+    "https://www.threads.com/share/BAayhFVCDp"
   ],
   "learned_facts": [
-    {
-      "at": "2026-11-23T22:48:06+00:00",
-      "topic": "https://youtu.be/NxTsA72O5x0?is=s-V7foF6lqFoaocy изучи детально о чём они говорят в этом видео",
-      "insight": "Изучено (Проект: Позновалка): «- YouTube». Ключевое: YouTube видео/Short: «Nischa Shah: They’re Lying To You About Buying a House! My 652510 Rule Built $200K Passive Income!» · Канал: The Diary Of A CEO (https://www.youtube.com/@TheDiaryOfACEO) | Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
-      "source": "https://youtu.be/NxTsA72O5x0?is=s-V7foF6lqFoaocy"
-    },
-    {
-      "id": "fact-dir-v343-iss108",
-      "ts": "2026-11-23T23:09:39.171351Z",
-      "project": "Главный Штаб",
-      "issue": 108,
-      "summary": "https://www.facebook.com/share/p/1ChJaWNsh1/: Здравия! Тим на связи. Главный Штаб, Задача #108.\n\n### Анализ ссылки\nСсылка `https://www.facebook.com/share/p/1ChJaWNsh1/` является **стандартной короткой ссылкой Facebook для репоста конкретного поста**. \n\n**Важное уточнение:**\n1. **Технический статус:** При переходе по ссылке с"
-    },
     {
       "id": "fact-dir-v343-iss109",
       "ts": "2026-11-24T00:21:36.758926Z",
@@ -735,6 +723,12 @@
       "project": "Traffic",
       "issue": 163,
       "summary": "Директор понял, что нужно создать задачу на основе нового видеоматериала про Reel AI для генерации фото и видео в Telegram.: Приветствую, `@true1team`! На связи **Тим**, Личный ИИ-Директор в Global Spirit Group (Контур: *Traffic*, Задача #163).\n\nРазбираю твою задачу по новому креативу **Reel AI** (`tg_8629_Reel_AI_5MB_60FPS_silent.mp4`), который завязан на Telegram-воронку генерации взрослого/развлекат"
+    },
+    {
+      "at": "2026-12-05T04:44:59+00:00",
+      "topic": "?\n\n[Привязанная ссылка для выполнения]: https://www.threads.com/share/BAayhFVCDp",
+      "insight": "Изучено (Проект: Главный Штаб): «Я занимаюсь созданием AI контента и обучением, но честно, вам не нужно платить за курс по ИИ, чтобы начать. Бесплатное обучение от крупнейших компаний в сфере И». Ключевое: Я занимаюсь созданием AI контента и обучением, но честно, вам не нужно платить за курс по ИИ, чтобы начать. Бесплатное обучение от крупнейших компаний в...",
+      "source": "https://www.threads.com/share/BAayhFVCDp"
     }
   ],
   "projects": {
@@ -890,13 +884,6 @@
     }
   },
   "recent_events": [
-    {
-      "at": "2026-11-18T22:57:18+00:00",
-      "kind": "study_skip",
-      "issue": null,
-      "url": "https://tbank-online.com/baf/6eNKZud3qzd.",
-      "summary": "URL недоступен: https://tbank-online.com/baf/6eNKZud3qzd. (HTTP Error 404: Not Found)"
-    },
     {
       "at": "2026-11-18T22:57:18+00:00",
       "kind": "cloud_study",
@@ -1449,6 +1436,13 @@
       "issue": null,
       "url": "https://www.threads.com/share/BAag3ctXZl",
       "summary": "Изучен материал (structured-cloud-analyzer): Изучить и применить\n\n[Привязанная ссылка для выполнения]: https://www.threads.com/share/BAag3ctXZl"
+    },
+    {
+      "at": "2026-12-05T04:44:59+00:00",
+      "kind": "cloud_study",
+      "issue": null,
+      "url": "https://www.threads.com/share/BAayhFVCDp",
+      "summary": "Изучен материал (structured-cloud-analyzer): ?\n\n[Привязанная ссылка для выполнения]: https://www.threads.com/share/BAayhFVCDp"
     }
   ],
   "failed_urls": {
